@@ -1,4 +1,12 @@
-# Chris Ritzo provided docs tour
+M-Lab collects much data from NDTP test run around the world. Note that the system is very conscious of not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) for good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.**
+
+## Table of Contents
+- [Chris Ritzo's docs highlights](#ritzo-highlights)
+- [General M-Lab resources](#m-lab-resources-general)
+- [Portal development](#portal-development)
+- [M-Lab prototype](#prototype)
+
+## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
 At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Chris Ritzo pointed out and went over a few documents to John Tigue.
 
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](https://docs.google.com/document/d/1Y97QwbSIHGN_Q6BaWD5z-Zh_I0uKe95S_9jkDh3fWYY/edit)
@@ -6,7 +14,8 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [Telescope](https://github.com/m-lab-tools/telescope)
   - Telescope is Phython code which is acts as an API'd client for getting data out of M-Lab's store in Google BigQuery
 
-# General M-Lab Resources
+
+## General M-Lab Resources<a name='m-lab-resources-general'></a>
 [This is copied over from the etherpad from the 2015-04-19 meeting.]
 - [M-Lab Public Discuss mailing list](https://groups.google.com/a/measurementlab.net/forum/?fromgroups#!forum/discuss)
 - [M-Lab support email address](mailto:support@measurementlab.net)
@@ -15,7 +24,7 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [NDT Fields and Descriptions](https://docs.google.com/a/opentechinstitute.org/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg)
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
-# Portal Development 
+## Portal Development<a name='portal-development'></a>
 [This is copied over from the etherpad from the 2015-04-19 meeting.]
 - [Portal example: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
   - Additional portal example: [Greece](http://hyperiontest.gr)
@@ -26,7 +35,7 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [Code for test prototype](https://github.com/m-lab/ndt-javascript-client)
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
-# The prototype by M-Lab prepped for 2015-04-19 meeting
+## The prototype by M-Lab prepped for 2015-04-19 meeting<a name='prototype'></a>
 [This is copied over from the etherpad from the 2015-04-19 meeting.]  
 >M-Lab staff have put together a prototype map of data aggregation to help seed the work at the hackathon.   That prototype is viewable here:  
 http://files.opentechinstitute.org/~kinkade/bq2geojson/html/  
