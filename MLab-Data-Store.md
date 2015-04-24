@@ -14,3 +14,23 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](http://goo.gl/Ek851t)
 - [NDT Fields and Descriptions](https://docs.google.com/a/opentechinstitute.org/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg)
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
+
+# Portal Development 
+[This is copied over from the etherpad from the 2015-04-19 meeting.]
+- [Portal example: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
+  - Additional portal example: [Greece](http://hyperiontest.gr)
+  - Additional portal example: [Austria](https://www.netztest.at/en/Karte)
+- [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
+- [Code for map prototype](https://github.com/m-lab/bq2geojson)
+- [Prototype measurement test](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
+- [Code for test prototype](https://github.com/m-lab/ndt-javascript-client)
+- [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
+
+# The prototype by M-Lab prepped for 2015-04-19 meeting
+[This is copied over from the etherpad from the 2015-04-19 meeting.]  
+>M-Lab staff have put together a prototype map of data aggregation to help seed the work at the hackathon.   That prototype is viewable here:  
+http://files.opentechinstitute.org/~kinkade/bq2geojson/html/  
+And the code is here:  
+https://github.com/m-lab/bq2geojson  
+and  
+https://github.com/m-lab/ndt-javascript-client
