@@ -6,6 +6,7 @@ M-Lab collects much data from NDTP test run around the world. Note that the syst
 - [Portal development](#portal-development)
 - [M-Lab prototype](#prototype)
 - [NDTP](#ndtp)
+- [JFT notes](#jft-notes)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
 At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Chris Ritzo pointed out and went over a few documents to John Tigue.
@@ -52,3 +53,13 @@ https://github.com/m-lab/ndt-javascript-client
   - http://software.internet2.edu/ndt/
   - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
 
+## JFT notes <a name='jft-notes'></a>
+Random M-Lab note gathered at 2015-04-19 meeting by John F Tigue.
+- M-Lab collects route data
+  - Here are the fields they collect:
+    - https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0
+    - lot of paris_traceroute stuff as well as much web100 fields
+- Dev may involve installing Google's Cloud SDK
+  - http://bigquery.google.com 
+- Canada has a "portal" (in M-Lab's terminology) cira.ca which saves M-Lab data (and more PII data) to postgreSQL
+  - http://performance.cira.ca/
