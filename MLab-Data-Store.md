@@ -5,6 +5,7 @@ M-Lab collects much data from NDTP test run around the world. Note that the syst
 - [General M-Lab resources](#m-lab-resources-general)
 - [Portal development](#portal-development)
 - [M-Lab prototype](#prototype)
+- [NDTP](#ndtp)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
 At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Chris Ritzo pointed out and went over a few documents to John Tigue.
@@ -25,17 +26,18 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
 ## Portal Development<a name='portal-development'></a>
-[This is copied over from the etherpad from the 2015-04-19 meeting.]
-- [Portal example: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
+[This is derived from the etherpad from the 2015-04-19 meeting.]
+- Portal examples 
+  - Best e.g.: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
   - Additional portal example: [Greece](http://hyperiontest.gr)
   - Additional portal example: [Austria](https://www.netztest.at/en/Karte)
-- [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
-- [Code for map prototype](https://github.com/m-lab/bq2geojson)
 - [Prototype measurement test](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
-- [Code for test prototype](https://github.com/m-lab/ndt-javascript-client)
-- [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
+  - [Code for test prototype](https://github.com/m-lab/ndt-javascript-client)
 
 ## The prototype by M-Lab prepped for 2015-04-19 meeting<a name='prototype'></a>
+- [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
+- [Code for map prototype](https://github.com/m-lab/bq2geojson)
+
 [This is copied over from the etherpad from the 2015-04-19 meeting.]  
 >M-Lab staff have put together a prototype map of data aggregation to help seed the work at the hackathon.   That prototype is viewable here:  
 http://files.opentechinstitute.org/~kinkade/bq2geojson/html/  
@@ -43,3 +45,10 @@ And the code is here:
 https://github.com/m-lab/bq2geojson  
 and  
 https://github.com/m-lab/ndt-javascript-client
+
+## NDTP<a name='ndtp'></a>
+- https://code.google.com/p/ndt/wiki/NDTProtocol
+- An effort of Internet2
+  - http://software.internet2.edu/ndt/
+  - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
+
