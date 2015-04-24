@@ -1,4 +1,4 @@
-M-Lab collects much data from NDTP test run around the world. Note that the system is very conscious of not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) for good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.**
+M-Lab collects the data from [NDTP](#ndtp) tests run around the world and stores that in Google's cloud. Note that the M-Lab system is very consciously not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) on tests run, for various good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.**
 
 ## Table of Contents
 - [Chris Ritzo's docs highlights](#ritzo-highlights)
