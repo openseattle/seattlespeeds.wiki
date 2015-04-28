@@ -1,6 +1,4 @@
-This is the start page of the wiki for the **SEANetMap** project. 
-
-[JFT: I just made up that cap/lower-case choiceset now. I am completely unattached to it, and as is it looks awkward.]
+This is the start page of the wiki for the **SEANetMap** project, a collaboration between [M-Lab](http://www.measurementlab.net/) and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -20,7 +18,7 @@ http://files.opentechinstitute.org/~kinkade/bq2geojson/html/
 https://github.com/m-lab/bq2geojson and https://github.com/m-lab/ndt-javascript-client
 
 ## Scope <a name='scope'></a>
-[TBD]
+1. Create a 
 
 ## Status, schedule, and road map<a name='status'></a>
 This is rather undefined as of 2015-04-23
