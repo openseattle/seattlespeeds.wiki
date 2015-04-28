@@ -8,7 +8,7 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
     - [2015-04-30](#2015-04-19-meeting)
     - [2015-05-07](#2015-05-07-meeting)
 - [History](#history)
-  - [Pre 2015-04-19 Work by M-Lab\(#prototype-work-by-mlab)
+  - [Pre 2015-04-19 Work by M-Lab](#prototype-work-by-mlab)
   - [2015-04-19 meeting](#2015-04-19-meeting)
   - [2015-04-23 meeting](#2015-04-23-meeting)
 
