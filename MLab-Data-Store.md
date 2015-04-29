@@ -35,23 +35,17 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [Prototype measurement test](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
   - [Code for test prototype](https://github.com/m-lab/ndt-javascript-client)
 
-## The prototype by M-Lab prepped for 2015-04-19 meeting<a name='prototype'></a>
+## The prototype by M-Lab<a name='prototype'></a>
+In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NTD tests aggregated into a hex tiling of the city.
 - [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
 - [Code for map prototype](https://github.com/m-lab/bq2geojson)
-
-[This is copied over from the etherpad from the 2015-04-19 meeting.]  
->M-Lab staff have put together a prototype map of data aggregation to help seed the work at the hackathon.   That prototype is viewable here:  
-http://files.opentechinstitute.org/~kinkade/bq2geojson/html/  
-And the code is here:  
-https://github.com/m-lab/bq2geojson  
-and  
-https://github.com/m-lab/ndt-javascript-client
 
 ## NDTP<a name='ndtp'></a>
 - https://code.google.com/p/ndt/wiki/NDTProtocol
 - An effort of Internet2
   - http://software.internet2.edu/ndt/
   - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
+- [NDT client and server, written in JavaScript](https://github.com/m-lab/ndt-javascript-client)
 
 ## JFT notes <a name='jft-notes'></a>
 Random M-Lab note gathered at 2015-04-19 meeting by John F Tigue.
