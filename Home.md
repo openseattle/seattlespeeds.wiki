@@ -39,7 +39,7 @@ The only other concretely define feature at this time is:
 
 Simply the above two goals with a fully fleshed out dev and deploy process is the current milestone. That would be significant: a new project off the ground on its own terms.
 
-After that there would still be a LOT of work to do, which has not be well defined.
+After that there would still be a LOT of work to do, which has not been well defined.
 
 So no schedule, and no roadmap past the next corner. Yes, clearly we know where we want to go roughly but not with discrete actionable tasks that can be taken up in a loosely couple group.
 
