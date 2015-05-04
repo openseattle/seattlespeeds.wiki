@@ -48,7 +48,9 @@ In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put
 - [NDT client and server, written in JavaScript](https://github.com/m-lab/ndt-javascript-client)
 
 ## JFT notes <a name='jft-notes'></a>
-### Random M-Lab related note gathered at the 2015-04-19 meeting by John F Tigue (JFT).
+This is a collection of rather disorganized but seemingly relevant notes related to M-Labs, gathered by John F Tigue (JFT).
+
+### Notes gathered at the 2015-04-19 meeting
 - M-Lab collects route data
   - Here are the fields they collect:
     - https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0
@@ -57,7 +59,8 @@ In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put
   - http://bigquery.google.com 
 - Canada has a "portal" (in M-Lab's terminology) cira.ca which saves M-Lab data (and more PII data) to postgreSQL
   - http://performance.cira.ca/
-### JFT notes gathered later than the 2015-04-19 meeting
+
+### Notes gathered later than the 2015-04-19 meeting
 - M-Labs is using [Paris Traceroute](http://www.paris-traceroute.net/) which is described as follows:
 
 >"Paris Traceroute is a new version of the well-known network diagnosis and measurement tool.
