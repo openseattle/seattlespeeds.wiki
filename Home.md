@@ -30,7 +30,7 @@ The main goal at this time is to bang out a Seattle specific site. Yet it is ver
 ## Status, schedule, and road map<a name='status'></a>
 [Last updated 2015-05-03 by JFT]
 
-Currently, we are still integrating the two codebases given to us by M-Labs:
+Currently, we are still integrating the two codebases given to us by M-Lab:
 - [Leaflet map w/ hexbin'd plot of aggregated test speed. Hex color = speed](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
 - [NDT JavaScript w/ D3 circle as progress bar](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
 
