@@ -1,4 +1,4 @@
-This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLabs]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
+This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
 The main communication channels at this time are:
 - This repo's issue tracker
