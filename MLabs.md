@@ -1,12 +1,25 @@
 M-Lab collects the data from [NDTP](#ndtp) tests run around the world and stores that in Google's cloud. Note that the M-Lab system is very consciously not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) on tests run, for various good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.**
 
 ## Table of Contents
-- [Chris Ritzo's docs highlights](#ritzo-highlights)
 - [General M-Lab resources](#m-lab-resources-general)
+- [Chris Ritzo's docs highlights](#ritzo-highlights)
 - [Portal development](#portal-development)
 - [M-Lab prototype](#prototype)
 - [NDT and related protocol](#ndt-and-ndtp)
 - [JFT notes](#jft-notes)
+
+
+## General M-Lab Resources<a name='m-lab-resources-general'></a>
+[Much of this was simply copied over from [the etherpad from the 2015-04-19 meeting](https://etherpad.net/p/Build_a_Broadband_map_for_Seattle), which may well have even more info in it than is curated here.]
+
+- http://measurementlab.net
+- https://github.com/m-lab-tools
+- [M-Lab Public Discuss mailing list](https://groups.google.com/a/measurementlab.net/forum/?fromgroups#!forum/discuss)
+- [M-Lab support email address](mailto:support@measurementlab.net)
+- [M-Lab Data Storage Access Overview](http://goo.gl/VEzHoO)
+- [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](http://goo.gl/Ek851t)
+- [NDT Fields and Descriptions](https://docs.google.com/a/opentechinstitute.org/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg)
+- [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
 At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Chris Ritzo pointed out and went over a few documents to John Tigue.
@@ -14,20 +27,7 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](https://docs.google.com/document/d/1Y97QwbSIHGN_Q6BaWD5z-Zh_I0uKe95S_9jkDh3fWYY/edit)
 - [M-Lab Data Storage Access Overview](https://docs.google.com/document/d/1d0_XqtVAaMdbrijEnDgKZ-ZpHYCgZSpiRnS_VxozgXA/edit)
 - [Telescope](https://github.com/m-lab-tools/telescope)
-  - Telescope is Phython code which is acts as an API'd client for extract raw measurements data out of M-Lab's store in Google BigQuery
-
-
-## General M-Lab Resources<a name='m-lab-resources-general'></a>
-- http://measurementlab.net
-- https://github.com/m-lab-tools
-
-[This is copied over from the etherpad from the 2015-04-19 meeting.]
-- [M-Lab Public Discuss mailing list](https://groups.google.com/a/measurementlab.net/forum/?fromgroups#!forum/discuss)
-- [M-Lab support email address](mailto:support@measurementlab.net)
-- [M-Lab Data Storage Access Overview](http://goo.gl/VEzHoO)
-- [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](http://goo.gl/Ek851t)
-- [NDT Fields and Descriptions](https://docs.google.com/a/opentechinstitute.org/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg)
-- [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
+  - Telescope is Python code which is acts as an API'd client for extract raw measurements data out of M-Lab's store in Google BigQuery
 
 ## Portal Development<a name='portal-development'></a>
 [This is derived from the etherpad from the 2015-04-19 meeting.]
