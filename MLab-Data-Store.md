@@ -47,14 +47,15 @@ In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put
   - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
 - [NDT client and server, written in JavaScript](https://github.com/m-lab/ndt-javascript-client)
 
+### M-Labs NDT Fields and Descriptions
+- There is a spreadsheet, [NDT Fields and Descriptions](https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0), which describes all the fields related to NDTP tests run against M-Labs globally situated servers.
+- M-Lab collects route data, about 33 `paris_traceroute` prefixed fields
+- Many `web100` prefixed fields
+
 ## JFT notes <a name='jft-notes'></a>
 This is a collection of rather disorganized but seemingly relevant notes related to M-Labs, gathered by John F Tigue (JFT).
 
 ### Notes gathered at the 2015-04-19 meeting
-- M-Lab collects route data
-  - Here are the fields they collect:
-    - https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0
-    - lot of paris_traceroute stuff as well as much web100 fields
 - Dev may involve installing Google's Cloud SDK
   - http://bigquery.google.com 
 - Canada has a "portal" (in M-Lab's terminology) cira.ca which saves M-Lab data (and more PII data) to postgreSQL
