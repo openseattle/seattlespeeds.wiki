@@ -1,5 +1,9 @@
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLabs]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
+The main communication channels at this time are:
+- This repo's issue tracker
+- the #codeforseattle IRC channel on freenode.net (low traffic)
+
 ## Table of Contents
 - [Introduction](#introduction)
 - [Scope](#scope)
@@ -19,8 +23,6 @@ Quoting the original meetup intro:
   
 Check out the following less than 3 minute video for a quick idea of what M-Lab is all about:  
 https://www.youtube.com/watch?v=RnIVMfBP4So
-
-The main communication channel at this time is the #codeforseattle IRC channel on freenode.net, of course anyone is welcome to join
 
 ## Scope <a name='scope'></a>
 The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but might best be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
