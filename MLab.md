@@ -33,11 +33,10 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 ## Portal Development<a name='portal-development'></a>
 In M-Lab's terminology, SEANetMap is a "portal."
  
-[This is derived from the etherpad from the 2015-04-19 meeting.]
-- Portal examples 
-  - Best: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
-  - Additional portal example: [Greece](http://hyperiontest.gr)
-  - Additional portal example: [Austria](https://www.netztest.at/en/Karte)
+The follow are examples of portals that use M-Lab's services:
+- Best: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
+- [Greece](http://hyperiontest.gr)
+- [Austria](https://www.netztest.at/en/Karte)
 
 ## The prototype by M-Lab<a name='prototype'></a>
 In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NDT tests aggregated into a hex tiling of the city.
