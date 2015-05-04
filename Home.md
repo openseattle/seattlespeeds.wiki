@@ -4,13 +4,14 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
 - [Introduction](#introduction)
 - [Scope](#scope)
 - [Status, schedule, and road map](#status)
-  - [Upcoming meetings](#upcoming-meetings)
-    - [2015-04-30](#2015-04-19-meeting)
+  - [Upcoming dates](#upcoming-meetings)
     - [2015-05-07](#2015-05-07-meeting)
+    - [2015-05-15](#2015-05-15)
 - [History](#history)
   - [Pre 2015-04-19 Work by M-Lab](#prototype-work-by-mlab)
   - [2015-04-19 meeting](#2015-04-19-meeting)
   - [2015-04-23 meeting](#2015-04-23-meeting)
+  - [2015-04-30 meeting](#2015-04-19-meeting)
 
 ## Introduction<a name='introduction'></a>
 Quoting the original meetup intro:
@@ -28,16 +29,14 @@ The main goal at this time is to bang out a Seattle specific site. Yet it is ver
 This is rather undefined as of 2015-04-23
 - [John Tigue](https://github.com/JohnTigue) is working on a map report which show the net test grouped by Seattle City Council District (see [#1](https://github.com/codeforseattle/seanetmap/issues/1)).
 
-### Upcoming meetings<a name='upcoming-meetings'></a>
-#### 2015-04-30<a name='2015-04-19-meeting'></a>
-April 30, Civic Hacking Night at Impact Hub Seattle, 6p.m to 9:00p.m  
-RSVP: http://www.meetup.com/Code-for-Seattle/events/221400416/  
-
-The weekly civic hacking night is a chance for you to spend time working on the civic application you've been meaning to work on. Need a project to work on or have an idea that you'd like help with? Attend to meet like-minded folks looking to team up on projects.
-
+### Upcoming dates<a name='upcoming-meetings'></a>
 #### 2015-05-07<a name='2015-05-07-meeting'></a>
 May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
 RSVP: http://www.meetup.com/Code-for-Seattle/events/222133718/
+
+#### 2015-05-15 <a name='2015-05-15'></a>
+The City may being making some announcement on this date.
+There has been expressed interest to talk about SEANetMap if it is ready for public conception...
 
 ## History<a name='history'></a>
 ### Pre 2015-04-19 Work by M-Lab<a name='prototype-work-by-mlab'></a>
@@ -63,3 +62,8 @@ https://etherpad.net/p/Build_a_Broadband_map_for_Seattle
 - This wiki started.
 - Server local storage work started.
 
+### 2015-04-30<a name='2015-04-19-meeting'></a>
+April 30, Civic Hacking Night at Impact Hub Seattle, 6p.m to 9:00p.m  
+RSVP: http://www.meetup.com/Code-for-Seattle/events/221400416/  
+
+It is not clear if anything SEANetMap related happened at that meeting. JFT was not present so cannot comment.
