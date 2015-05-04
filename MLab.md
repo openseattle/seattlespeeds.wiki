@@ -40,7 +40,7 @@ In M-Lab's terminology, SEANetMap is a "portal."
   - Additional portal example: [Austria](https://www.netztest.at/en/Karte)
 
 ## The prototype by M-Lab<a name='prototype'></a>
-In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NTD tests aggregated into a hex tiling of the city.
+In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NDT tests aggregated into a hex tiling of the city.
 - [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
 - [Code for map prototype](https://github.com/m-lab/bq2geojson)
 
@@ -48,11 +48,11 @@ In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put
 M-Lab collects the data from NDTP runs from around the world and stores that datat in Google's cloud. Note that the M-Lab system is very consciously not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) on tests run, for various good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.** Any info above and beyond what M-Lab collects will need to be kept at SEANetMap servers. This has not been defined yet.
 
 ## NDT and NDTP<a name='ndt-and-ndtp'></a>
-The Network Diagnostic Tool (NTD) is client and server software which communicates via the Network Diagnostic Tool Protocol (NDTP). SEANetMap uses [ndt-javascript-client](https://github.com/m-lab/ndt-javascript-client), a JavaScript NDT client implementation which communicates via WebSockets.
+The Network Diagnostic Tool (NDT) is client and server software which communicates via the Network Diagnostic Tool Protocol (NDTP). SEANetMap uses [ndt-javascript-client](https://github.com/m-lab/ndt-javascript-client), a JavaScript NDT client implementation which communicates via WebSockets.
 
 An example app demoing ndt-javascript-client performing an NDT run with the progress and results rendered via D3 is at: [Prototype measurement test](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
 
-[NTD's home page](https://code.google.com/p/ndt/) describes the tool as:
+[NDT's home page](https://code.google.com/p/ndt/) describes the tool as:
 >The Network Diagnostic Tool (NDT) is a client/server program that provides network configuration and performance testing to a users desktop or laptop computer. The system is composed of a client program (command line or java applet) and a pair of server programs (a webserver and a testing/analysis engine). Both command line and web-based clients communicate with a Web100-enhanced server to perform these diagnostic functions. Multi-level results allow novice and expert users to view and understand the test results.
 
 [The protocol's home site](https://code.google.com/p/ndt/wiki/NDTProtocol) describes NDTP as follows:
