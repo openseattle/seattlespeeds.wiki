@@ -5,7 +5,7 @@ M-Lab collects the data from [NDTP](#ndtp) tests run around the world and stores
 - [General M-Lab resources](#m-lab-resources-general)
 - [Portal development](#portal-development)
 - [M-Lab prototype](#prototype)
-- [NDTP](#ndtp)
+- [NDT and related protocol](#ndt-and-ndtp)
 - [JFT notes](#jft-notes)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
@@ -40,12 +40,19 @@ In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put
 - [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
 - [Code for map prototype](https://github.com/m-lab/bq2geojson)
 
-## NDTP<a name='ndtp'></a>
-- https://code.google.com/p/ndt/wiki/NDTProtocol
-- An effort of Internet2
-  - http://software.internet2.edu/ndt/
-  - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
-- [NDT client and server, written in JavaScript](https://github.com/m-lab/ndt-javascript-client)
+## NDT and NDTP<a name='ndt-and-ndtp'></a>
+The Network Diagnostic Tool (NTD) is client and server software which communicates via the Network Diagnostic Tool Protocol (NDTP). SEANetMap uses [ndt-javascript-client](https://github.com/m-lab/ndt-javascript-client), a JavaScript NDT client implementation which communicates via WebSockets.
+
+[NTD's home page](https://code.google.com/p/ndt/) describes the tool as:
+>The Network Diagnostic Tool (NDT) is a client/server program that provides network configuration and performance testing to a users desktop or laptop computer. The system is composed of a client program (command line or java applet) and a pair of server programs (a webserver and a testing/analysis engine). Both command line and web-based clients communicate with a Web100-enhanced server to perform these diagnostic functions. Multi-level results allow novice and expert users to view and understand the test results.
+
+[The protocol's home site](https://code.google.com/p/ndt/wiki/NDTProtocol) describes NDTP as follows:
+>The Network Diagnostic Tool (NDT) is a client/server program that provides network configuration and performance testing to a user's computer. It uses a well-defined protocol (Network Diagnostic Tool Protocol - NDTP) to provide a reliable communication link between client and server. This protocol documentation is sufficient to allow outside parties to write compatible NDT clients without consulting the NDT source code. This documentation contains a state transition diagrams detailing the various states that the components (both server and client) can be in, and the valid messages that can or will be transmitted or received in those states.
+
+NDTP is an effort of Internet2
+- http://software.internet2.edu/ndt/
+- http://www.internet2.edu/products-services/performance-analytics/performance-tools/
+
 
 ### M-Labs NDT Fields and Descriptions
 - There is a spreadsheet, [NDT Fields and Descriptions](https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0), which describes all the fields related to NDTP tests run against M-Labs globally situated servers.
