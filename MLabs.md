@@ -14,10 +14,13 @@ At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Ch
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](https://docs.google.com/document/d/1Y97QwbSIHGN_Q6BaWD5z-Zh_I0uKe95S_9jkDh3fWYY/edit)
 - [M-Lab Data Storage Access Overview](https://docs.google.com/document/d/1d0_XqtVAaMdbrijEnDgKZ-ZpHYCgZSpiRnS_VxozgXA/edit)
 - [Telescope](https://github.com/m-lab-tools/telescope)
-  - Telescope is Phython code which is acts as an API'd client for getting data out of M-Lab's store in Google BigQuery
+  - Telescope is Phython code which is acts as an API'd client for extract raw measurements data out of M-Lab's store in Google BigQuery
 
 
 ## General M-Lab Resources<a name='m-lab-resources-general'></a>
+- http://measurementlab.net
+- https://github.com/m-lab-tools
+
 [This is copied over from the etherpad from the 2015-04-19 meeting.]
 - [M-Lab Public Discuss mailing list](https://groups.google.com/a/measurementlab.net/forum/?fromgroups#!forum/discuss)
 - [M-Lab support email address](mailto:support@measurementlab.net)
@@ -55,6 +58,7 @@ NDTP is an effort of Internet2
 
 
 ### M-Labs NDT Fields and Descriptions
+- The main M-Lab's NDTP test results are stored in Google BigQuery.
 - There is a spreadsheet, [NDT Fields and Descriptions](https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0), which describes all the fields related to NDTP tests run against M-Labs globally situated servers.
 - M-Lab collects route data, about 33 `paris_traceroute` prefixed fields
 - Many `web100` prefixed fields
