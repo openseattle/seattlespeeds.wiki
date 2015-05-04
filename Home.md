@@ -23,11 +23,23 @@ https://www.youtube.com/watch?v=RnIVMfBP4So
 The main communication channel at this time is the #codeforseattle IRC channel on freenode.net, of course anyone is welcome to join
 
 ## Scope <a name='scope'></a>
-The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but can also be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
+The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but might best be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
 
 ## Status, schedule, and road map<a name='status'></a>
-This is rather undefined as of 2015-04-23
-- [John Tigue](https://github.com/JohnTigue) is working on a map report which show the net test grouped by Seattle City Council District (see [#1](https://github.com/codeforseattle/seanetmap/issues/1)).
+[Last updated 2015-05-03 by JFT]
+
+Currently, we are still integrating the two codebases given to us by M-Labs:
+- [Leaflet map w/ hexbin'd plot of aggregated test speed. Hex color = speed](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
+- [NDT JavaScript w/ D3 circle as progress bar](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
+
+The only other concretely define feature at this time is:
+- [John Tigue](https://github.com/JohnTigue) is working on a Leaflet with test speeds aggregated by Seattle City Council districts (see [#1](https://github.com/codeforseattle/seanetmap/issues/1)).
+
+Simply the above two goals with a fully fleshed out dev and deploy process is the current milestone. That would be significant: a new project off the ground on its own terms.
+
+After that there would still be a LOT of work to do, which has not be well defined.
+
+So no schedule, and no roadmap past the next corner. Yes, clearly we know where we want to go roughly but not with discrete actionable tasks that can be taken up in a loosely couple group.
 
 ### Upcoming dates<a name='upcoming-meetings'></a>
 #### 2015-05-07<a name='2015-05-07-meeting'></a>
@@ -36,7 +48,7 @@ RSVP: http://www.meetup.com/Code-for-Seattle/events/222133718/
 
 #### 2015-05-15 <a name='2015-05-15'></a>
 The City may being making some announcement on this date.
-There has been expressed interest to talk about SEANetMap if it is ready for public conception...
+There has been expressed interest to talk about SEANetMap if it is ready for public consumption...
 
 ## History<a name='history'></a>
 ### Pre 2015-04-19 Work by M-Lab<a name='prototype-work-by-mlab'></a>
