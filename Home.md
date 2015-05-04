@@ -35,7 +35,7 @@ Currently, we are still integrating the two codebases given to us by M-Labs:
 - [NDT JavaScript w/ D3 circle as progress bar](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/)
 
 The only other concretely define feature at this time is:
-- [John Tigue](https://github.com/JohnTigue) is working on a Leaflet with test speeds aggregated by Seattle City Council districts (see [#1](https://github.com/codeforseattle/seanetmap/issues/1)).
+- [John Tigue](https://github.com/JohnTigue) is working on a Leaflet map with test speeds aggregated by Seattle City Council districts (see [#1](https://github.com/codeforseattle/seanetmap/issues/1)).
 
 Simply the above two goals with a fully fleshed out dev and deploy process is the current milestone. That would be significant: a new project off the ground on its own terms.
 
