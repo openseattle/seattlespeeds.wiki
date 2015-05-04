@@ -57,14 +57,14 @@ NDTP is an effort of Internet2
 - http://www.internet2.edu/products-services/performance-analytics/performance-tools/
 
 
-### M-Labs NDT Fields and Descriptions
+### M-Lab NDT Fields and Descriptions
 - The main M-Lab's NDTP test results are stored in Google BigQuery.
-- There is a spreadsheet, [NDT Fields and Descriptions](https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0), which describes all the fields related to NDTP tests run against M-Labs globally situated servers.
+- There is a spreadsheet, [NDT Fields and Descriptions](https://docs.google.com/spreadsheets/d/1l-WdnbYAlkXBSlkazXHYso7Lvo_8HlDNDJSLwd1ustg/edit#gid=0), which describes all the fields related to NDTP tests run against M-Lab's globally situated servers.
 - M-Lab collects route data, about 33 `paris_traceroute` prefixed fields
 - Many `web100` prefixed fields
 
 ## JFT notes <a name='jft-notes'></a>
-This is a collection of rather disorganized but seemingly relevant notes related to M-Labs, gathered by John F Tigue (JFT).
+This is a collection of rather disorganized but seemingly relevant notes related to M-Lab, gathered by John F Tigue (JFT).
 
 ### Notes gathered at the 2015-04-19 meeting
 - Dev may involve installing Google's Cloud SDK
@@ -73,11 +73,11 @@ This is a collection of rather disorganized but seemingly relevant notes related
   - http://performance.cira.ca/
 
 ### Notes gathered later than the 2015-04-19 meeting
-- M-Labs is using [Paris Traceroute](http://www.paris-traceroute.net/) which is described as follows:
+- M-Lab is using [Paris Traceroute](http://www.paris-traceroute.net/) which is described as follows:
 
 >"Paris Traceroute is a new version of the well-known network diagnosis and measurement tool.
 >  
 >Why should you use Paris traceroute?
 >Because traceroute fails in the presence of routers that employ load balancing on packet header fields.
 
-In the M-Labs data store the information is stored in multiple fields (roughly 33 fields), which all start with the prefix `paris_traceroute_hop`.
+In M-Lab's data store the information is stored in multiple fields (roughly 33 fields), which all start with the prefix `paris_traceroute_hop`.
