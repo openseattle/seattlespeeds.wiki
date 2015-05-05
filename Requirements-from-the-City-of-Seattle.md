@@ -7,7 +7,7 @@ Published: May 5, 2015
 
 **Purpose:** To illustrate progress toward the Mayor’s goal of competitive, equal, and affordable broadband service that approaches a rapidly evolving gigabit standard.
 
-**Requirements:**
+**Requirements:**  
 _User submits their broadband experience_
 - User accesses a website where a proven tool is used to assess key elements of the user’s broadband speed. Elements include: 
   - Auto-populated elements:
