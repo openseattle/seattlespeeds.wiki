@@ -23,8 +23,7 @@ This page serves as a central clearing house for M-Lab related information relat
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
-At the 2015-04-19 meeting, specific to the issue of getting data out of M-Lab Chris Ritzo pointed out and went over a few documents to John Tigue.
-
+Chris Ritzo was one of the two M-Lab folks present at the 2015-04-19 meeting. Specific to the issue of getting data out of M-Lab, he pointed out a few document worth knowing about. Those are the following:
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](https://docs.google.com/document/d/1Y97QwbSIHGN_Q6BaWD5z-Zh_I0uKe95S_9jkDh3fWYY/edit)
 - [M-Lab Data Storage Access Overview](https://docs.google.com/document/d/1d0_XqtVAaMdbrijEnDgKZ-ZpHYCgZSpiRnS_VxozgXA/edit)
 - [Telescope](https://github.com/m-lab-tools/telescope)
