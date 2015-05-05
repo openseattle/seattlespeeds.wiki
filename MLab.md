@@ -1,14 +1,20 @@
 This page serves as a central clearing house for M-Lab related information related to the SEANetMap project.
 
 ## Table of Contents
+- [Prototype by M-Lab](#prototype)
 - [General M-Lab resources](#m-lab-resources-general)
 - [Chris Ritzo's docs highlights](#ritzo-highlights)
 - [Portal development](#portal-development)
-- [M-Lab prototype](#prototype)
 - [Personally identifying information](#pii)
 - [NDT and related protocol](#ndt-and-ndtp)
 - [JFT notes](#jft-notes)
 
+## The prototype by M-Lab<a name='prototype'></a>
+In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NDT tests aggregated into a hex tiling of the city.
+- [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
+- [Code for map prototype](https://github.com/m-lab/bq2geojson)
+
+Notice how the prototype is entitled `M-Lab hexbinned maps using Turf.js` (Turf is used in Node, not the browser) and that the code's repo is called bq2geojson, where "bq" is short for Google's BigQuery which is where M-Lab stores the NDT test results data.
 
 ## General M-Lab Resources<a name='m-lab-resources-general'></a>
 [Much of this was simply copied over from [the etherpad from the 2015-04-19 meeting](https://etherpad.net/p/Build_a_Broadband_map_for_Seattle), which may well have even more info in it than is curated here.]
@@ -36,11 +42,6 @@ The follow are examples of portals that use M-Lab's services:
 - Best: [Canadian Internet Registration Authority .CA Performance Test](http://performance.cira.ca/)
 - [Greece](http://hyperiontest.gr)
 - [Austria](https://www.netztest.at/en/Karte)
-
-## The prototype by M-Lab<a name='prototype'></a>
-In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NDT tests aggregated into a hex tiling of the city.
-- [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
-- [Code for map prototype](https://github.com/m-lab/bq2geojson)
 
 ## Personally identifying information<a name='pii'></a>
 M-Lab collects the data from NDTP runs from around the world and stores that datat in Google's cloud. Note that the M-Lab system is very consciously not collecting [PII](http://en.wikipedia.org/wiki/Personally_identifiable_information) on tests run, for various good reasons. Yet the context of this project is different and so it may very well collection PII, **with explicit opt-in from users.** Any info above and beyond what M-Lab collects will need to be kept at SEANetMap servers. This has not been defined yet.
