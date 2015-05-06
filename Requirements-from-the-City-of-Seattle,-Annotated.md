@@ -57,7 +57,7 @@ This is already being tracked as [Issue #9](https://github.com/codeforseattle/se
 
 Note, according to Will Suanders: "The state map aggregated at the census block level.  Tracts are larger than blocks, and both are readily available in GIS-world. If you want to aggregate, block level is probably preferable."
 
-Emails of 2015-05-06 make it look like this will be "census block," modulo any privacy concerns that anyone raise.
+Emails of 2015-05-06 make it look like this will be "census block," modulo any privacy concerns that arise.
 
 #### CityReq2.1
 >For each census tract, data is aggregated to represent the broadband experience in the area
