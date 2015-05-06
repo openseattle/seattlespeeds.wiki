@@ -15,48 +15,49 @@ Quoting the original document:
 >To illustrate progress toward the Mayor’s goal of competitive, equal, and affordable broadband service that approaches a rapidly evolving gigabit standard.
 
 ## Requirements
-### CityReq1 
->User submits their broadband experience
+### CityReq1 (User submits their broadband experience)
 >User accesses a website where a proven tool is used to assess key elements of the user’s broadband speed. Elements include: 
 
-#### CityReq1.1
-- Auto-populated elements:
-  - Upload and download speed
-  - Latency
-  - Time of day
-  - Location
-  - Service provider, as determined by IP address lookup
-  - Device used, as determined by broswer/header (e.g. computer, mobile device)
+#### CityReq1.1 (Auto-populated elements)
+>- Upload and download speed
+- Latency
+- Time of day
+- Location
+- Service provider, as determined by IP address lookup
+- Device used, as determined by broswer/header (e.g. computer, mobile device)
 
-#### CityReq1.2
-- End-user populated elements (opt-in):
-- Location type (e.g. residence, business, public space)
+#### CityReq1.2 (End-user populated elements (opt-in))
+>- Location type (e.g. residence, business, public space)
 - Connection type (Cable, DSL, Fiber, Cellular, Other, Unknown)
 - Advertised speeds, if known
 - Cost of service, if known
 
-### CityReq2 
->Data is summarized by census tract
+### CityReq2 (Data is summarized by census tract)
+#### CityReq2.1
+>For each census tract, data is aggregated to represent the broadband experience in the area
+- A minimum of 5 responses is required for any data to be reported in a census tract
 
-- For each census tract, data is aggregated to represent the broadband experience in the area
-  - A minimum of 5 responses is required for any data to be reported in a census tract
-- Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
-  - Dark green. Two or more gigabit providers observed (Download speed > 900mbps)
-  - Light green. One or more providers observed (Download speed >900mbps)
-  - Light yellow. Two or more providers observed providing broadband (Download speed >20mpbs)
-  - Yellow. One or more providers observed providing broadband internet service (Download speed >20mbps)
-  - Light red. One or more providers observed providing internet service (Download speed >7mpbs)
-  - Red. No providers providing atleast 7mbps internet service.
+#### CityReq2.2
+>Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
+- Dark green. Two or more gigabit providers observed (Download speed > 900mbps)
+- Light green. One or more providers observed (Download speed >900mbps)
+- Light yellow. Two or more providers observed providing broadband (Download speed >20mpbs)
+- Yellow. One or more providers observed providing broadband internet service (Download speed >20mbps)
+- Light red. One or more providers observed providing internet service (Download speed >7mpbs)
+- Red. No providers providing atleast 7mbps internet service.
 
-### CityReq3
->User views the broadband map
+### CityReq3 (User views the broadband map)
+#### CityReq3.1
+>Map shows an overlay of census tracts over the City, with each tract color-coded by the state of broadband experience in the tract as defined in the summary section.
 
-- Map shows an overlay of census tracts over the City, with each tract color-coded by the state of broadband experience in the tract as defined in the summary section.
-- Users may click on a tract to see more detail for the area, including:
-  - Wireline providers available
-  - Average speed/latency by provider in the area
-  - Other insight into performance (e.g. performance by time of day)
-- Map also provides a city-level summary of performance by provider
-  - Average speed/latency
-  - Performance by time of day
-  - Wired vs. wireless performance
+#### CityReq3.2
+>Users may click on a tract to see more detail for the area, including:
+- Wireline providers available
+- Average speed/latency by provider in the area
+- Other insight into performance (e.g. performance by time of day)
+
+#### CityReq3.3
+>Map also provides a city-level summary of performance by provider
+- Average speed/latency
+- Performance by time of day
+- Wired vs. wireless performance
