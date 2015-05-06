@@ -1,7 +1,7 @@
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
 The main communication channels at this time are:
-- This repo's issue tracker
+- [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
 - the #codeforseattle IRC channel on freenode.net (low traffic)
 
 ## Table of Contents
@@ -9,8 +9,11 @@ The main communication channels at this time are:
 - [Scope](#scope)
 - [Status, schedule, and road map](#status)
   - [Upcoming dates](#upcoming-meetings)
-    - [2015-05-07](#2015-05-07-meeting)
-    - [2015-05-12](#2015-05-12)
+    - [2015-05-07](#2015-05-07): Code for Seattle's Civic Hack Night
+    - [2015-05-12](#2015-05-12): Seattle Citizens Technology Advisory Board
+    - [2014-05-13](#2015-05-13): CUGOS Spring Fling
+    - [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
+    - [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
 - [History](#history)
   - [Pre 2015-04-19 Work by M-Lab](#prototype-work-by-mlab)
   - [2015-04-19 meeting](#2015-04-19-meeting)
@@ -44,13 +47,28 @@ After that there would still be a LOT of work to do, which has not been well def
 So no schedule, and no roadmap past the next corner. Yes, clearly we know where we want to go roughly but not with discrete actionable tasks that can be taken up in a loosely couple group.
 
 ### Upcoming dates<a name='upcoming-meetings'></a>
-#### 2015-05-07<a name='2015-05-07-meeting'></a>
-May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
-RSVP: http://www.meetup.com/Code-for-Seattle/events/222133718/
+#### 2015-05-07<a name='2015-05-07'></a>
+- Thursday May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
+- http://www.meetup.com/Code-for-Seattle/events/222133718/
 
 #### 2015-05-12<a name='2015-05-12'></a>
-Seattle Citizens Technology Advisory Board – May 12  
-http://www.meetup.com/Code-for-Seattle/events/222327790/
+- Tuesday May 12, Seattle Citizens Technology Advisory Board
+- http://www.meetup.com/Code-for-Seattle/events/222327790/
+
+####2015-05-13<a name='2015-05-13'></a>
+- Wednesday May 13, CUGOS Spring Fling, all day
+- University of Washington in Seattle 
+- http://cugos.org/2015-spring-fling/
+
+#### 2015-05-14<a name='2015-05-14'></a>
+- Civic Hacking Night at Impact Hub Seattle
+- Thursday, May 14, 2015 6:00 PM to 9:00 PM
+- http://www.meetup.com/Code-for-Seattle/events/222327819/
+
+#### 2015-05-21<a name='2015-05-21'></a>
+- Civic Hacking Night at Impact Hub Seattle
+- Thursday, May 21, 2015 6:00 PM to 9:00 PM
+- http://www.meetup.com/Code-for-Seattle/events/222327833/
 
 ## History<a name='history'></a>
 ### Pre 2015-04-19 Work by M-Lab<a name='prototype-work-by-mlab'></a>
