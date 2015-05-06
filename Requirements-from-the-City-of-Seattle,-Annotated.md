@@ -11,17 +11,16 @@ This page server two purposes:
 
 # List of requirements
 This is a quick jump index of the requirements
-- CityReq1 (User submits their broadband experience)
-  - CityReq1.1 (Auto-populated elements)
-  -  CityReq1.2 (End-user populated elements (opt-in))
-- CityReq2 (Data is summarized by census tract)
-  - CityReq2.1
-  - CityReq2.2
-- CityReq3 (User views the broadband map)
-  - CityReq3.1
-  - CityReq3.2
-  - CityReq3.3
-
+- [CityReq1 (User submits their broadband experience)](#cityreq1-user-submits-their-broadband-experience)
+  - [CityReq1.1 (Auto-populated elements)](#cityreq11-auto-populated-elements)
+  -  [CityReq1.2 (End-user populated elements (opt-in))](#cityreq12-end-user-populated-elements-opt-in)
+- [CityReq2 (Data is summarized by census tract)](#cityreq2-data-is-summarized-by-census-tract)
+  - [CityReq2.1](#cityreq21)
+  - [CityReq2.2](#cityreq22)
+- [CityReq3 (User views the broadband map)](#cityreq3-user-views-the-broadband-map)
+  - [CityReq3.1](#cityreq31)
+  - [CityReq3.2](#cityreq32)
+  - [CityReq3.3](#cityreq33)
 
 # The City's Requirements, Annotated
 ## Goal
