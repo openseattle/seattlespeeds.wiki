@@ -1,5 +1,7 @@
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
+![](http://www.cabletv.com/wp-content/uploads/23880/southpark2-e1381512103454.png)
+
 The main communication channels at this time are:
 - [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
 - the #codeforseattle IRC channel on freenode.net (low traffic)
