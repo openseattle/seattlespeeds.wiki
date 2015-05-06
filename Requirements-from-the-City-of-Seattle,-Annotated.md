@@ -1,4 +1,4 @@
-# Annotated feedback on the City of Seattle's Requirements
+# The City of Seattle's Requirements, annotated with feedback
 On 2015-05-05, the City of Seattle published their requirements document. The document was published by email as a Word document (DOCX file) which was as faithfully as possible converted to GFM here in the wiki at:  [[Requirements from the City of Seattle]].
 
 This page server two purposes:  
