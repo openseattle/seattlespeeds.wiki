@@ -53,7 +53,9 @@ All of CityReq1.2 will have to be new UI and data stored in a server which is no
 The most relevant existing issue for this is [#16: ISP dialog](https://github.com/codeforseattle/seanetmap/issues/16)
 
 ### CityReq2 (Data is summarized by census tract)
-This is already being tracked as [Issue #9](https://github.com/codeforseattle/seanetmap/issues/9).
+This is already being tracked in the issues:
+- [Issue #1](https://github.com/codeforseattle/seanetmap/issues/1) Aggregate test results by political boundaries
+- [Issue #9](https://github.com/codeforseattle/seanetmap/issues/9) Aggregate test results by US Census boundaries
 
 Note, according to Will Suanders: "The state map aggregated at the census block level.  Tracts are larger than blocks, and both are readily available in GIS-world. If you want to aggregate, block level is probably preferable."
 
