@@ -61,18 +61,20 @@ Note, according to Will Suanders: "The state map aggregated at the census block 
 >For each census tract, data is aggregated to represent the broadband experience in the area
 - A minimum of 5 responses is required for any data to be reported in a census tract
 
-[`bq2geojson`](https://github.com/m-lab/bq2geojson) is the NodeJS-base tool the M-Lab provided for making the GeoJSON hexbinned maps as can be seen in [the M-Lab prototype](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/). (While I am referencing that map-based visualization, let me just point out that it is animatable i.e. there is a dimension of time -- a series of maps like frames in a movie.)
+[`bq2geojson`](https://github.com/m-lab/bq2geojson) is the JavaScript NodeJS-base tool that M-Lab provided for making the GeoJSON hexbinned maps as can be seen in [the M-Lab prototype](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/). (While I am referencing that map-based visualization, let me just point out that it is animatable i.e. there is a dimension of time -- a series of maps like frames in a movie. We have not addressed that aspect of the domain at all...)
  
-If one peruses the page source, this can be found:
+If one peruses the prototype's page source, this can be found:
 ```JavaScript
 // The minimum number of data points in any given hex cell for a cell to be
 // considered statistically relevant.  These cells will either not be
 // displayed or will be displayed with a different styling.
 var min_data_points = 30;
 ```
-So minimal thresholding is already in the code. We just need to set `min_data_points` to 5
+So minimal thresholding is already in the code. We just need to set `min_data_points` to 5.
 
-Currently, `bq2geojson` only aggregates by a hex grid.
+Currently, `bq2geojson` only aggregates by a regular hex grid. But Chris Ritzo was telling me about an exciting new feature being added to `bq2geojson` real soon if work on it has not already started: the ability to bin by arbitrary polygons (being tracked as [Issue #24(https://github.com/codeforseattle/seanetmap/issues/24). 
+
+`bq2geojson` uses some new JavaScript tech that came out of Mapbox last fall, called [Turf](http://turfjs.org/). Turf can aggregate points in polygons, so I assume that is what Ritzo is referring to. What this means is that we will be able to easily feed `bq2geojson` arbitrary maps (in GoeJSON format) and it will bin/aggregate the data according the the irregular shapes (read: polygons) in the maps. Specifically, we can feed it census blocks, census tracks, Seattle City Council Districts, hex grids, Seattle neighborhoods, etc.
 
 #### CityReq2.2
 >Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
