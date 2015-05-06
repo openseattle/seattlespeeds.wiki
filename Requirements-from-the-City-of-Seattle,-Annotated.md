@@ -20,7 +20,9 @@ Quoting the original document:
 
 M-Lab servers are clearly what is being used as the "prove tool" and indeed it is. 
 
-Just to be explicit, the JavaScript NDT client is rather new so it is hard to call it "proven." It seems it is a new feature of NDT 3.7.0 which just [release on 2015-05-01](https://lists.internet2.edu/sympa/arc/ndt-dev/2015-05/msg00004.html): "Adds a WebSockets-based client, allowing modern web browsers to perform NDT tests without requiring the use of any plugins." Nonetheless, it seems to be performing well, although we have found [a CPU hogging flaw](https://github.com/codeforseattle/seanetmap/issues/21) but should be fixable soon enough, M-Labs in on it if not already done fixing it.
+Just to be explicit, the JavaScript NDT client is rather new so it is hard to call it "proven." It seems it is a new feature of NDT 3.7.0 which just [release on 2015-05-01](https://lists.internet2.edu/sympa/arc/ndt-dev/2015-05/msg00004.html): "Adds a WebSockets-based client, allowing modern web browsers to perform NDT tests without requiring the use of any plugins." 
+
+Nonetheless, it seems to be performing its core task well enough, although we have found [a CPU hogging flaw](https://github.com/codeforseattle/seanetmap/issues/21) but that should be fixable soon enough, M-Labs in on it if they have not already fixed it (we have not folded in their latest code).
 
 >Elements include: 
 
@@ -31,6 +33,10 @@ Just to be explicit, the JavaScript NDT client is rather new so it is hard to ca
 - Location
 - Service provider, as determined by IP address lookup
 - Device used, as determined by broswer/header (e.g. computer, mobile device)
+
+- Upload-speed, download-speed, and latency are all properties of the NDT test that are collected by M-Lab so that is already taken care of for us. 
+- Time of day is also collected by M-Lab (`log_time`).
+- Location as well is recorded by M-Lab (`client_geolocation*`) although there may be issues of resolution. In the 2015-04-19 meeting they mentioned that they intentionally do not collection PII. It may be that we might wish to collect location at a higher resolution. If the user allows (it is a browser thing, not under the client apps control) then we can collect their geolocation as provided by HTML5 APIs. This is already open as [issue #5](https://github.com/codeforseattle/seanetmap/issues/5).
 
 #### CityReq1.2 (End-user populated elements (opt-in))
 >- Location type (e.g. residence, business, public space)
