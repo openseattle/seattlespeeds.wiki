@@ -20,7 +20,7 @@ Quoting the original document:
 ### CityReq1 (User submits their broadband experience)
 >User accesses a website where a proven tool is used to assess key elements of the user’s broadband speed. 
 
-M-Lab servers are clearly what is being used as the "prove tool" and indeed it is. 
+M-Lab technology and servers are clearly what will be used to fit the bill for "proven tool."  
 
 Just to be explicit, the JavaScript NDT client is rather new so it is hard to call it "proven." It seems it is a new feature of NDT 3.7.0 which just [release on 2015-05-01](https://lists.internet2.edu/sympa/arc/ndt-dev/2015-05/msg00004.html): "Adds a WebSockets-based client, allowing modern web browsers to perform NDT tests without requiring the use of any plugins." 
 
