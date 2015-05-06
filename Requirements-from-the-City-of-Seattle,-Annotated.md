@@ -74,7 +74,7 @@ So minimal thresholding is already in the code. We just need to set `min_data_po
 
 Currently, `bq2geojson` only aggregates by a regular hex grid. But Chris Ritzo was telling me about an exciting new feature being added to `bq2geojson` real soon if work on it has not already started: the ability to bin by arbitrary polygons (being tracked as [Issue #24(https://github.com/codeforseattle/seanetmap/issues/24). 
 
-`bq2geojson` uses some new JavaScript tech that came out of Mapbox last fall, called [Turf](http://turfjs.org/). Turf can aggregate points in polygons, so I assume that is what Ritzo is referring to. What this means is that we will be able to easily feed `bq2geojson` arbitrary maps (in GoeJSON format) and it will bin/aggregate the data according the the irregular shapes (read: polygons) in the maps. Specifically, we can feed it census blocks, census tracks, Seattle City Council Districts, hex grids, Seattle neighborhoods, etc.
+`bq2geojson` uses some new JavaScript tech that came out of Mapbox last fall, called [Turf](http://turfjs.org/). Turf can aggregate points in polygons, so I assume that is what Ritzo is referring to. What this means is that we will be able to easily feed `bq2geojson` arbitrary maps (in GeoJSON format) and it will bin/aggregate the data according the the irregular shapes (read: polygons) in the maps. Specifically, we can feed it census blocks, census tracks, Seattle City Council Districts, hex grids, Seattle neighborhoods, etc.
 
 #### CityReq2.2
 >Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
@@ -101,7 +101,7 @@ We need these census tract maps. Will Saunders mentioned: "Tracts are larger tha
 
 [Issue #6](https://github.com/codeforseattle/seanetmap/issues/6) is where we are tracking the need for provider area maps.
 
-Note that this gets into charts. Most of the visualizations mentioned are map based. Charting is simply something that hasn't been addressed much and there is nothing in the code for implemening such at this time. Certainly charting is not exotic and charts provide clear value. [D3](http://d3js.org/) is clearly the technological basis that should be used for any charting in this project. Brett Miller's work already uses D3, as does the prototype net measurement tool from [M-Lab](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/). We can hand-craft as needed although there are already excellent D3-based charting libraries, for example [C3](http://c3js.org/).
+Note that this gets into charts. Most of the visualizations mentioned are map based. Charting is simply something that hasn't been addressed much and there is nothing in the code for implementing such at this time. Certainly charting is not exotic and charts provide clear value. [D3](http://d3js.org/) is clearly the technological basis that should be used for any charting in this project. Brett Miller's work already uses D3, as does the prototype net measurement tool from [M-Lab](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/). We can hand-craft as needed although there are already excellent D3-based charting libraries, for example [C3](http://c3js.org/).
 
 #### CityReq3.3
 >Map also provides a city-level summary of performance by provider
