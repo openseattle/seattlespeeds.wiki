@@ -36,13 +36,17 @@ Nonetheless, it seems to be performing its core task well enough, although we ha
 
 - Upload-speed, download-speed, and latency are all properties of the NDT test that are collected by M-Lab so that is already taken care of for us. 
 - Time of day is also collected by M-Lab (`log_time`).
-- Location as well is recorded by M-Lab (`client_geolocation*`) although there may be issues of resolution. In the 2015-04-19 meeting they mentioned that they intentionally do not collection PII. It may be that we might wish to collect location at a higher resolution. If the user allows (it is a browser thing, not under the client apps control) then we can collect their geolocation as provided by HTML5 APIs. This is already open as [issue #5](https://github.com/codeforseattle/seanetmap/issues/5).
+- Location as well is recorded by M-Lab (`client_geolocation*`) although there may be issues of resolution. In the 2015-04-19 meeting M-Lab mentioned that they intentionally do not collection PII. It may be that we might wish to collect location at a higher resolution. If the user allows (it is a browser thing, not under the client apps control) then we can collect their geolocation as provided by HTML5 APIs. This is already open as [issue #5](https://github.com/codeforseattle/seanetmap/issues/5).
+- Mapping IPAddr to service provider should be trivial. NodeJS already has a high performance module, [`node-maxmind`](https://github.com/runk/node-maxmind) that does that as a one-liner.
+- Client device spec: looks like M-Lab collects this data (`connection_spec.client_browser`, `connection_spec.client_os`, etc.) but the fields are marked as optional. This will require some investigation.
 
 #### CityReq1.2 (End-user populated elements (opt-in))
 >- Location type (e.g. residence, business, public space)
 - Connection type (Cable, DSL, Fiber, Cellular, Other, Unknown)
 - Advertised speeds, if known
 - Cost of service, if known
+
+All of CityReq1.2 will have to be new UI and data stored in a server which is not M-Labs. This is pretty bread-and-butter web-app stuff though: work that needs to be done but no surprises, on well trodden paths. This feels like it could be something that a UX person could add value to by making the process as pleasant as possible so that users actually fill it out without much resentment. 
 
 ### CityReq2 (Data is summarized by census tract)
 #### CityReq2.1
