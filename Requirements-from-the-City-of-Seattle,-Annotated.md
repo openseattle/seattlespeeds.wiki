@@ -76,7 +76,7 @@ So minimal thresholding is already in the code. We just need to set `min_data_po
 
 Currently, `bq2geojson` only aggregates by a regular hex grid. But Chris Ritzo was telling me about an exciting new feature being added to `bq2geojson` real soon if work on it has not already started: the ability to bin by arbitrary polygons. (This is being tracked as [Issue #24](https://github.com/codeforseattle/seanetmap/issues/24)). 
 
-`bq2geojson` uses some new JavaScript tech that came out of Mapbox last fall, called [Turf](http://turfjs.org/). Turf can aggregate points in polygons, so I assume that is what Ritzo is referring to. What this means is that we will be able to easily feed `bq2geojson` arbitrary maps (in GeoJSON format) and it will bin/aggregate the data according the the irregular shapes (read: polygons) in the maps. Specifically, we can feed it census blocks, census tracks, Seattle City Council Districts, hex grids, Seattle neighborhoods, etc.
+`bq2geojson` uses some new JavaScript tech that came out of Mapbox last fall, called [Turf](http://turfjs.org/). Turf can aggregate points in polygons, so I assume that is what Ritzo is referring to. What this means is that we will be able to easily feed `bq2geojson` arbitrary maps (in GeoJSON format) and it will bin/aggregate the data according to the GeoJSON polygons (read: the irregular shapes) in a map. For example, we will be able to feed `bq2geojson` census blocks, census tracks, Seattle City Council Districts, hex grids, Seattle neighborhoods, etc.
 
 #### CityReq2.2
 >Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
