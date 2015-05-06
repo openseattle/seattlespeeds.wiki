@@ -10,7 +10,7 @@ The main communication channels at this time are:
 - [Status, schedule, and road map](#status)
   - [Upcoming dates](#upcoming-meetings)
     - [2015-05-07](#2015-05-07-meeting)
-    - [2015-05-15](#2015-05-15)
+    - [2015-05-12](#2015-05-12)
 - [History](#history)
   - [Pre 2015-04-19 Work by M-Lab](#prototype-work-by-mlab)
   - [2015-04-19 meeting](#2015-04-19-meeting)
@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=RnIVMfBP4So
 The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but might best be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
 
 ## Status, schedule, and road map<a name='status'></a>
-[Last updated 2015-05-03 by JFT]
+[Last updated 2015-05-06 by JFT]
 
 Currently, we are still integrating the two codebases given to us by M-Lab:
 - [Leaflet map w/ hexbin'd plot of aggregated test speed. Hex color = speed](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
@@ -48,9 +48,9 @@ So no schedule, and no roadmap past the next corner. Yes, clearly we know where 
 May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
 RSVP: http://www.meetup.com/Code-for-Seattle/events/222133718/
 
-#### 2015-05-15 <a name='2015-05-15'></a>
-The City may being making some announcement on this date.
-There has been expressed interest to talk about SEANetMap if it is ready for public consumption...
+#### 2015-05-12<a name='2015-05-12'></a>
+Seattle Citizens Technology Advisory Board – May 12  
+http://www.meetup.com/Code-for-Seattle/events/222327790/
 
 ## History<a name='history'></a>
 ### Pre 2015-04-19 Work by M-Lab<a name='prototype-work-by-mlab'></a>
