@@ -91,7 +91,7 @@ Yes, please. The colors are currently horribly confusing, as well as aesthetical
 #### CityReq3.1
 >Map shows an overlay of census tracts over the City, with each tract color-coded by the state of broadband experience in the tract as defined in the summary section.
 
-We need these census tract maps. Will Saunders mentioned: "Tracts are larger than blocks, and both are readily available in GIS-world." I have just open a new issue to track this, [Issue #]().
+We need these census tract maps. Will Saunders mentioned: "Tracts are larger than blocks, and both are readily available in GIS-world." I have noted the need to acquire these maps in [Issue #9](https://github.com/codeforseattle/seanetmap/issues/9).
 
 #### CityReq3.2
 >Users may click on a tract to see more detail for the area, including:
