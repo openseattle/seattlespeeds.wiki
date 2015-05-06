@@ -38,7 +38,7 @@ Nonetheless, it seems to be performing its core task well enough, although we ha
 
 - Upload-speed, download-speed, and latency are all properties of the NDT test that are collected by M-Lab so that is already taken care of for us. 
 - Time of day is also collected by M-Lab (`log_time`).
-- Location as well is recorded by M-Lab (`client_geolocation*`) although there may be issues of resolution. In the 2015-04-19 meeting M-Lab mentioned that they intentionally do not collection PII. It may be that we might wish to collect location at a higher resolution. Additionally, if the user allows (it is a browser permissions thing, not directly under the control of the client app) then we can collect their geolocation as provided by HTML5 APIs. This is being tracked in [Issue #5](https://github.com/codeforseattle/seanetmap/issues/5).
+- Location as well is recorded by M-Lab (`client_geolocation*`) although there may be issues of resolution. In the 2015-04-19 meeting M-Lab mentioned that they intentionally do not collect PII. It may be that we might wish to collect location at a higher resolution. Additionally, if the user allows (it is a browser permissions thing, not directly under the control of the client app) then we can collect their geolocation as provided by HTML5 APIs. This is being tracked in [Issue #5](https://github.com/codeforseattle/seanetmap/issues/5).
 - Mapping IPAddr to service provider should be trivial. NodeJS already has a high performance module, [`node-maxmind`](https://github.com/runk/node-maxmind) that does that as a one-liner.
 - Client device spec: looks like M-Lab collects this data (`connection_spec.client_browser`, `connection_spec.client_os`, etc.) but the fields are marked as optional. This will require some investigation.
 
