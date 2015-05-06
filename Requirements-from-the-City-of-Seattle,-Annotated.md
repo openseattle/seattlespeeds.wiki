@@ -46,12 +46,27 @@ Nonetheless, it seems to be performing its core task well enough, although we ha
 - Advertised speeds, if known
 - Cost of service, if known
 
-All of CityReq1.2 will have to be new UI and data stored in a server which is not M-Labs. This is pretty bread-and-butter web-app stuff though: work that needs to be done but no surprises, on well trodden paths. This feels like it could be something that a UX person could add value to by making the process as pleasant as possible so that users actually fill it out without much resentment. 
+All of CityReq1.2 will have to be new UI and data stored in a server which is not M-Lab. This is pretty bread-and-butter web-app stuff though: work that needs to be done but no surprises, on well trodden paths. This feels like it could be something that a UX person could add value to by making the process as pleasant as possible so that users actually fill in the form with minimal resentment. 
 
 ### CityReq2 (Data is summarized by census tract)
+Note, according to Will Suanders: "The state map aggregated at the census block level.  Tracts are larger than blocks, and both are readily available in GIS-world. If you want to aggregate, block level is probably preferable."
+
 #### CityReq2.1
 >For each census tract, data is aggregated to represent the broadband experience in the area
 - A minimum of 5 responses is required for any data to be reported in a census tract
+
+[`bq2geojson`](https://github.com/m-lab/bq2geojson) is the NodeJS-base tool the M-Lab provided for making the GeoJSON hexbinned maps as can be seen in [the M-Lab prototype](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/). (While I am referencing that map-based visualization, let me just point out that it is animatable i.e. there is a dimension of time -- a series of maps like frames in a movie.)
+ 
+If one peruses the page source, this can be found:
+```JavaScript
+// The minimum number of data points in any given hex cell for a cell to be
+// considered statistically relevant.  These cells will either not be
+// displayed or will be displayed with a different styling.
+var min_data_points = 30;
+```
+So minimal thresholding is already in the code. We just need to set `min_data_points` to 5
+
+Currently, `bq2geojson` only aggregates by a hex grid.
 
 #### CityReq2.2
 >Broadband experience is defined as the number of wired providers observed to offer high speed residential service in the tract. 
@@ -61,6 +76,8 @@ All of CityReq1.2 will have to be new UI and data stored in a server which is no
 - Yellow. One or more providers observed providing broadband internet service (Download speed >20mbps)
 - Light red. One or more providers observed providing internet service (Download speed >7mpbs)
 - Red. No providers providing atleast 7mbps internet service.
+
+Yes, please. The colors are currently horribly confusing, as well as aesthetically... suboptimal. This is already being tracked as [issue #14](https://github.com/codeforseattle/seanetmap/issues/14), which I just update to refer back to here for the new color scheme.
 
 ### CityReq3 (User views the broadband map)
 #### CityReq3.1
