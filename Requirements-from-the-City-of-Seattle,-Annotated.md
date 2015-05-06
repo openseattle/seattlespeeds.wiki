@@ -1,6 +1,7 @@
 # The City of Seattle's Requirements, annotated with feedback
 On 2015-05-05, the City of Seattle published their requirements document. The document was published by email as a Word document (DOCX file) which was as faithfully as possible converted to GFM here in the wiki at:  [[Requirements from the City of Seattle]].
 
+# Purpose of this document
 This page server two purposes:  
 1: Each requirement gets a unique ID number and URL (hover over any requirement's title to make a copyable URL icon appear to the left of the title). This will prove useful when individual requirements are being referenced in the code, wiki, and issues.  
   
@@ -8,6 +9,21 @@ This page server two purposes:
 
 (Out of band, meta-commentary on this feedback process might be most appropriately made in [Issue #23](https://github.com/codeforseattle/seanetmap/issues/23), although anyone with any in-band comments should just go ahead and leave them here in this wiki page.)
 
+# List of requirements
+This is a quick jump index of the requirements
+- CityReq1 (User submits their broadband experience)
+  - CityReq1.1 (Auto-populated elements)
+  -  CityReq1.2 (End-user populated elements (opt-in))
+- CityReq2 (Data is summarized by census tract)
+  - CityReq2.1
+  - CityReq2.2
+- CityReq3 (User views the broadband map)
+  - CityReq3.1
+  - CityReq3.2
+  - CityReq3.3
+
+
+# The City's Requirements, Annotated
 ## Goal
 Quoting the original document:  
 >To have a dynamic map showing real-world broadband experiences across the city, and allow the public to contribute their broadband experience using proven tools.
