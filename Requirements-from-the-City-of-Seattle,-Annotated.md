@@ -15,12 +15,12 @@ This is a quick jump index of the requirements
   - [CityReq1.1 (Auto-populated elements)](#cityreq11-auto-populated-elements)
   -  [CityReq1.2 (End-user populated elements (opt-in))](#cityreq12-end-user-populated-elements-opt-in)
 - [CityReq2 (Data is summarized by census tract)](#cityreq2-data-is-summarized-by-census-tract)
-  - [CityReq2.1](#cityreq21)
-  - [CityReq2.2](#cityreq22)
+  - [CityReq2.1](#cityreq21) Sample size must be > 4 (privacy concerns)
+  - [CityReq2.2](#cityreq22) Traffic light color scheme indicates net quality
 - [CityReq3 (User views the broadband map)](#cityreq3-user-views-the-broadband-map)
-  - [CityReq3.1](#cityreq31)
-  - [CityReq3.2](#cityreq32)
-  - [CityReq3.3](#cityreq33)
+  - [CityReq3.1](#cityreq31) Traffic light colored choropleth on political boundaries
+  - [CityReq3.2](#cityreq32) Explore stats and provider options, given an area
+  - [CityReq3.3](#cityreq33) City-level summary charts
 
 # The City's Requirements, Annotated
 ## Goal
