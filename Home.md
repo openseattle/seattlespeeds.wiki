@@ -2,12 +2,9 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
 
 ![](http://www.cabletv.com/wp-content/uploads/23880/southpark2-e1381512103454.png)
 
-The main communication channels at this time are:
-- [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
-- the #codeforseattle IRC channel on freenode.net (low traffic)
-
 ## Table of Contents
 - [Introduction](#introduction)
+- [Communication channels](#comms)
 - [Scope](#scope)
 - [Status and road map](#status)
 - [Calendar](#calendar)
@@ -28,6 +25,13 @@ Quoting the original meetup intro:
   
 Check out the following less than 3 minute video for a quick idea of what M-Lab is all about:  
 https://www.youtube.com/watch?v=RnIVMfBP4So
+
+## Communication channels<a name='comms'></a>
+The main communication channels at this time are:
+- [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
+- The **fully public** email list [seanetmap@googlegroups.com](mailto:seanetmap@googlegroups.com)
+  - The list's archive is at: https://groups.google.com/d/forum/seanetmap
+- the #codeforseattle IRC channel on freenode.net (low traffic)
 
 ## Scope <a name='scope'></a>
 The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but might best be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
