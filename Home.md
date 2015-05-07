@@ -29,8 +29,12 @@ https://www.youtube.com/watch?v=RnIVMfBP4So
 ## Communication channels<a name='comms'></a>
 The main communication channels at this time are:
 - [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
-- The **fully public** email list [seanetmap@googlegroups.com](mailto:seanetmap@googlegroups.com)
-  - The list's archive is at: https://groups.google.com/d/forum/seanetmap
+- The **fully public** email list with searchable archive: [seanetmap@googlegroups.com](mailto:seanetmap@googlegroups.com)
+  - The archive is at: https://groups.google.com/d/forum/seanetmap
+  - To subscribe
+    - send email to [seanetmap+subscribe@googlegroups.com](mailto:seanetmap+subscribe@googlegroups.com)
+    - or use [the web interface](https://groups.google.com/forum/#!forum/seanetmap/join)
+  - To unsubscribe: https://groups.google.com/forum/#!forum/seanetmap/unsubscribe
 - the #codeforseattle IRC channel on freenode.net (low traffic)
 
 ## Scope <a name='scope'></a>
