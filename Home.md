@@ -30,7 +30,8 @@ https://www.youtube.com/watch?v=RnIVMfBP4So
 The main communication channels at this time are:
 - [This repo's issue tracker](https://github.com/codeforseattle/seanetmap/issues)
 - The **fully public** email list with searchable archive: [seanetmap@googlegroups.com](mailto:seanetmap@googlegroups.com)
-  - The archive is at: https://groups.google.com/d/forum/seanetmap
+  - To read the archive
+    - https://groups.google.com/d/forum/seanetmap
   - To subscribe
     - send email to [seanetmap+subscribe@googlegroups.com](mailto:seanetmap+subscribe@googlegroups.com)
     - or use [the web interface](https://groups.google.com/forum/#!forum/seanetmap/join)
