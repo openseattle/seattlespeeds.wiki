@@ -45,7 +45,7 @@ Very little actual coding is currently happening. Most work at this time is orga
   - architecture overview
   - developer guide
   - deploy guide
-  - testing processes)
+  - testing processes
 - lay down code's structure and test framework
 - get CI/CD going with an actual "live" deploy of the code
 - etc. 
