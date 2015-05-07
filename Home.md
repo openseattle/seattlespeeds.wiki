@@ -34,7 +34,8 @@ The main communication channels at this time are:
   - To subscribe
     - send email to [seanetmap+subscribe@googlegroups.com](mailto:seanetmap+subscribe@googlegroups.com)
     - or use [the web interface](https://groups.google.com/forum/#!forum/seanetmap/join)
-  - To unsubscribe: https://groups.google.com/forum/#!forum/seanetmap/unsubscribe
+  - To unsubscribe
+    - https://groups.google.com/forum/#!forum/seanetmap/unsubscribe
 - the #codeforseattle IRC channel on freenode.net (low traffic)
 
 ## Scope <a name='scope'></a>
