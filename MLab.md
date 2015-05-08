@@ -1,4 +1,7 @@
 This page serves as a central clearing house for M-Lab related information relevant to the SEANetMap project.
+  
+Check out the following less than 3 minute video for a quick idea of what M-Lab is all about:  
+https://www.youtube.com/watch?v=RnIVMfBP4So
 
 ## Table of Contents
 - [Prototype by M-Lab](#prototype)
