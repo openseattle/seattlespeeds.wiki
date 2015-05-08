@@ -8,7 +8,6 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
 - [Scope](#scope)
 - [Status and road map](#status)
 - [Calendar](#calendar)
-  - [2015-05-07](#2015-05-07): Code for Seattle's Civic Hack Night
   - [2015-05-12](#2015-05-12): Seattle Citizens Technology Advisory Board
   - [2014-05-13](#2015-05-13): CUGOS Spring Fling
   - [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
@@ -18,6 +17,7 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
   - [2015-04-19 meeting](#2015-04-19-meeting)
   - [2015-04-23 meeting](#2015-04-23-meeting)
   - [2015-04-30 meeting](#2015-04-19-meeting)
+  - [2015-05-07](#2015-05-07): Code for Seattle's Civic Hack Night
 
 ## Introduction<a name='introduction'></a>
 Quoting the original meetup intro:
@@ -70,10 +70,6 @@ After that there would still be a LOT of work to do, which has not been well def
 So no schedule, and no roadmap past the next corner. Yes, clearly we know where we want to go roughly but not with discrete actionable tasks that can be taken up in a loosely couple group.
 
 ## Calendar<a name='calendar'></a>
-### 2015-05-07<a name='2015-05-07'></a>
-- Thursday May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
-- http://www.meetup.com/Code-for-Seattle/events/222133718/
-
 ### 2015-05-12<a name='2015-05-12'></a>
 - Tuesday May 12, Seattle Citizens Technology Advisory Board
 - http://www.meetup.com/Code-for-Seattle/events/222327790/
@@ -122,3 +118,8 @@ April 30, Civic Hacking Night at Impact Hub Seattle, 6p.m to 9:00p.m
 RSVP: http://www.meetup.com/Code-for-Seattle/events/221400416/  
 
 It is not clear if anything SEANetMap related happened at that meeting. JFT was not present so cannot comment.
+
+### 2015-05-07<a name='2015-05-07'></a>
+- Thursday May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
+- http://www.meetup.com/Code-for-Seattle/events/222133718/
+- Good session. Bruce Blood was there to interface from the city. Brett Miller, Yonas Berhe, John Tigue, were banging on things. A new contribute named Scott may have liked the kool-aid.
