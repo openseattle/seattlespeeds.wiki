@@ -22,9 +22,6 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
 ## Introduction<a name='introduction'></a>
 Quoting the original meetup intro:
 > Code for Seattle is teaming up with M-Lab to work on a city broadband map for Seattle! The goal is to build an online tool for collecting and visualizing speed test data, and allowing citizens to easily compare internet options and costs.  
-  
-Check out the following less than 3 minute video for a quick idea of what M-Lab is all about:  
-https://www.youtube.com/watch?v=RnIVMfBP4So
 
 ## Communication channels<a name='comms'></a>
 The main communication channels at this time are:
