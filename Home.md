@@ -1,5 +1,9 @@
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
 
+The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogether.com])
+
+(Note that the domain name broadbandtogether.com has no official connotations associated with it. It is simply a domain at which to demo the code.)
+
 ![](http://www.cabletv.com/wp-content/uploads/23880/southpark2-e1381512103454.png)
 
 ## Table of Contents
