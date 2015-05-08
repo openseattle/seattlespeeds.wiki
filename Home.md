@@ -12,7 +12,7 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
   - [2014-05-13](#2015-05-13): CUGOS Spring Fling
   - [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
   - [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
-  - [Archive of meeting](#history)
+  - [Archive of meetings](#history)
 
 ## Introduction<a name='introduction'></a>
 Quoting the original meetup intro:
