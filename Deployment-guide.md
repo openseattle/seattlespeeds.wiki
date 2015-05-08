@@ -2,4 +2,4 @@
 
 See: http://tigue.com/seanetmap/deployment-guide.html]
 
-[JFT 2015-05-07: tonight at the Civic Hack Night I will spend time migrating the document into here. From now on this URL will be the source of the document such that multiple people can edit the document.
+[JFT 2015-05-07: tonight at the Civic Hack Night I will spend time migrating the document into here. From now on this URL will be the source of the document such that multiple people can edit the document.]
