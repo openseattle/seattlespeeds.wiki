@@ -16,7 +16,7 @@ For a quick introduction to what M-Lab is all about check out the
 ## The prototype by M-Lab<a name='prototype'></a>
 In advance of the 2015-04-19 meeting with folks from Code for Seattle, M-Lab put together a prototype HTML/JavaScript app which provides a map of Seattle with previous NDT test results aggregated into a hex tiling of Seattle.
 - [M-Lab's Prototype map](http://files.opentechinstitute.org/~kinkade/bq2geojson/html/)
-- [Code for map prototype](https://github.com/m-lab/bq2geojson)
+- [Code for map prototype](https://github.com/m-lab/bq2geojson) (i.e. `bq2geojson`)
 
 Notice how the prototype is entitled `M-Lab hexbinned maps using Turf.js` (in this case, Turf is used in Node, not the browser) and that the code's repo is called bq2geojson, where "bq" is short for Google's BigQuery which is where M-Lab stores the NDT test results data.
 
