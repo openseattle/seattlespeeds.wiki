@@ -33,6 +33,8 @@ Notice how the prototype is entitled `M-Lab hexbinned maps using Turf.js` (in th
 - [M-Lab Telescope](https://github.com/m-lab-tools/telescope)
 
 ## Chris Ritzo's docs highlights<a name='ritzo-highlights'></a>
+(These 3 documents are in the list above; these are the one which are probably best to start learning with.)
+
 Chris Ritzo was one of the two M-Lab folks present at the 2015-04-19 meeting. Specific to the issue of getting data out of M-Lab, he pointed out a few document worth knowing about. Those are the following:
 - [How to Run Basic Cloud SDK Queries on the M-Lab Dataset](https://docs.google.com/document/d/1Y97QwbSIHGN_Q6BaWD5z-Zh_I0uKe95S_9jkDh3fWYY/edit)
 - [M-Lab Data Storage Access Overview](https://docs.google.com/document/d/1d0_XqtVAaMdbrijEnDgKZ-ZpHYCgZSpiRnS_VxozgXA/edit)
