@@ -120,6 +120,8 @@ We need these census tract maps. Will Saunders mentioned: "Tracts are larger tha
 
 [Issue #6](https://github.com/codeforseattle/seanetmap/issues/6) is where we are tracking the need for provider area maps.
 
+For example, consider [Google's Video Quality Report](https://www.google.co.uk/get/videoqualityreport/) which can show a graph for CenturyLink performance in Seattle, broken down by time of day.
+
 Also, note that this brings up the issue of charts and graphs. Most of the visualizations mentioned are map based. Charting is simply something that has not been addressed much and there is nothing in the code for implementing such at this time. Certainly charting is not exotic and charts provide clear value. [D3](http://d3js.org/) is clearly the technological basis that should be used for any charting in this project. Brett Miller's work already uses D3, as does the prototype net measurement tool from [M-Lab](http://files.opentechinstitute.org/~critzo/mlab/examples/ndt-javascript-client/examples/d3_circle/). We can hand-craft as needed although there are already excellent D3-based charting libraries, for example [C3](http://c3js.org/). The only caveat with regards to D3 is that some old browsers still limping around on the web cannot be supported, for example ie8 and less cannot handle D3. Such dinosaurs represent some single digit percentage of the current clients, which will asymptotically approach zero over the next few years.
 
 #### CityReq3.3
