@@ -10,9 +10,6 @@ The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogeth
 - [Scope](#scope)
 - [Status and road map](#status)
 - [Calendar](#calendar)
-  - [2015-05-12](#2015-05-12): Seattle Citizens Technology Advisory Board
-  - [2014-05-13](#2015-05-13): CUGOS Spring Fling
-  - [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
   - [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
   - [Archive of meetings](#history)
 
@@ -123,3 +120,12 @@ It is not clear if anything SEANetMap related happened at that meeting. JFT was 
 - Thursday May 7, Civic Hacking Night at Socrata, 6p.m to 9:00p.m  
 - http://www.meetup.com/Code-for-Seattle/events/222133718/
 - Good session. Bruce Blood was there to interface from the city. Brett Miller, Yonas Berhe, John Tigue, were banging on things. A new contribute named Scott may have liked the kool-aid.
+
+###[2015-05-12](#2015-05-12): Seattle Citizens Technology Advisory Board
+JFT was present made a very brief presentation.
+
+###[2014-05-13](#2015-05-13): CUGOS Spring Fling
+JFT was present. Talked to multiple people. They liked the idea. Hopefully a seed was planted.
+
+### [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
+JFT and Yonas Berhe were present. Eliot was on-boarded.
