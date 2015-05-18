@@ -3,7 +3,7 @@
 <div id="text-table-of-contents">
 <ul>
 <li><a href="#sec-1">1. SEANetMap: Architecture</a>
-</li>
+<ul>
 <li><a href="#sec-1-2">1.2. Introduction</a></li>
 <li><a href="#sec-1-3">1.3. Caution regarding development risks</a>
 <ul>
@@ -21,10 +21,9 @@
 <li><a href="#sec-1-7">1.7. Out of scope for v1.x</a>
 <ul>
 <li><a href="#sec-1-7-1">1.7.1. Heat maps</a></li>
-<li><a href="#sec-1-7-2">1.7.2. Automatic provider identification</a></li>
-<li><a href="#sec-1-7-3">1.7.3. Containerization</a></li>
-<li><a href="#sec-1-7-4">1.7.4. User registration</a></li>
-<li><a href="#sec-1-7-5">1.7.5. Hosting of map data</a></li>
+<li><a href="#sec-1-7-2">1.7.2. Containerization</a></li>
+<li><a href="#sec-1-7-3">1.7.3. User registration</a></li>
+<li><a href="#sec-1-7-4">1.7.4. Hosting of map data</a></li>
 </ul>
 </li>
 </ul>
@@ -35,7 +34,6 @@
 
 
 # SEANetMap: Architecture<a id="sec-1" name="sec-1"></a>
-
 
 ## Introduction<a id="sec-1-2" name="sec-1-2"></a>
 
@@ -84,7 +82,7 @@ code as given to Code for Seattle is written in JavaScript, where
 "initial code" means [the code for the prototype site](https://github.com/m-lab/bq2geojson) put together by
 M-Lab (client-side JavaScript leveraging Leaflet maps, and NodeJS
 based JavaScript extracting data from M-Lab's data repository and
-generating GeoJSON maps) as well as the Network Diagnostic Tool (NDT) [JavaScript cllent code](https://github.com/m-lab/ndt-javascript-client) which
+generating GeoJSON maps) as well as the Network Diagnostic Tool (NDT) [JavaScript client code](https://github.com/m-lab/ndt-javascript-client) which
 works in browsers and NodeJS. 
 
 Once JavaScript is a given (as is the case with this project), then NodeJS for the server is a natural choice. 
@@ -95,6 +93,12 @@ ecosystem around NodeJS.  In terms of business "social proof" evidence
 of NodeJS being full-scale ready for prime time web infrastructure
 consider recent developments out of two of the biggest cloud
 providers.
+
+-   Microsoft 
+    -   Microsoft's [NTVS](http://www.infoworld.com/article/2902172/node-js/microsoft-brings-node-js-debugging-to-visual-studio.html) (Node.js Tools 1.0 for Visual Studio) brings NodeJS
+        front-and-center into the MS shops. For them Microsoft's Visual Studio can now be used for dev, debug, and
+        deploy-to-Azure of NodeJS. (NodeJS: the Google JavaScript engine! It would seem that post-Balmer
+        MSFT has come to terms with its current reality.)
 
 -   Amazon
     -   With Lambda, Amazon has essentially recently made NodeJS the
@@ -108,13 +112,14 @@ providers.
         instance.
     -   [AWS Lambda – Run Code in the Cloud | AWS Official Blog](https://aws.amazon.com/blogs/aws/run-code-cloud/)
     -   [Why AWS Lambda is a Masterstroke from Amazon | Gigaom Research](http://research.gigaom.com/2015/01/why-aws-lambda-is-a-masterstroke-from-amazon/)
--   Microsoft 
-    -   Microsoft's [NTVS](http://www.infoworld.com/article/2902172/node-js/microsoft-brings-node-js-debugging-to-visual-studio.html) (Node.js Tools 1.0 for Visual Studio) brings NodeJS
-        front-and-center into the MS shops. For them Microsoft's Visual Studio can now be used for dev, debug, and
-        deploy-to-Azure of NodeJS. (NodeJS: the Google JavaScript engine! It would seem that post-Balmer
-        MSFT has come to terms with its current reality.)
 
-A single language for both the client and server web-apps makes
+Here is a screen shot of Amazon's AWS console, the home page for admins and owners inside AWS:
+
+![img](aws-console.png)
+
+Notice how Lambda is the second item, right after EC2 which is the core product of AWS. Lambda is that important, and currently a distinguishing feature of AWS over competitors.
+
+So, a single language for both the client and server web-apps makes
 deeper sense than simply as a specious argument of one language to rule them all. For example, Google
 DevTools in Chrome is arguably the most impressive debug and performance dev tool
 to have come out of the last ten years of Open Source Software.
@@ -173,7 +178,7 @@ to the back end, which for this project ends where the SEANetMap server acts as 
 
 "Front end" encompasses any HTML, CSS, and JavaScript sent over HTTP to a users browser.
 
-![Network traffic](https://github.com/codeforseattle/seanetmap/blob/master/docs/images/over-the-net.jpg)
+![img](over-the-net.jpg)
 
 The basic sequence overview from a network traffic view point is:
 
@@ -198,10 +203,11 @@ The basic sequence overview from a network traffic view point is:
     -   Wave
     -   and Resellers?
     
-    Automatic provider detection is technically possible but is out of scope for now.
-    Manual is sufficient, and even if automatic were built out, there are still cases where the user would want to override that.
+    See 1.5.2.3 for how the backend automatically identifies a users broadband provider.
+    Even in the case that the broadband provider can be automatic identified, there are still cases where the user would want to override that.
+    So there will always be a way for the user to specify their provider, and it will by default be set to what the server automatically determines via the MaxMind database.
     
-    Clearly this should not be hardwired into HTML. Whether it comes out of a config file or a database it yet to be determined.
+    Clearly the list of providers should not be hardwired into HTML. Whether it comes out of a config file or a database it yet to be determined.
 
 2.  Run and store network tests
 
@@ -215,8 +221,6 @@ The basic sequence overview from a network traffic view point is:
     
     -   Currently only collecting testers IP
         -   [issue #5](https://github.com/codeforseattle/seanetmap/issues/5), could be gathering geo-location using HTML5 APIs
-    
-    -   The CSS is funky [said willscott](https://github.com/codeforseattle/seanetmap/issues/3)
 
 3.  Various data visualizations
 
@@ -319,7 +323,7 @@ The basic sequence overview from a network traffic view point is:
 
 ### Back end<a id="sec-1-5-2" name="sec-1-5-2"></a>
 
-![Backend components](https://github.com/codeforseattle/seanetmap/blob/master/docs/images/backend-1.jpg)
+![img](backend-1.jpg)
 
 At its core SEANetMap is a NodeJS application.
 In this diagram broadbandtogether.com is simply a dummy deploy site; SEANetMap will be deployed many places, including firstly by the City of Seattle.
@@ -337,7 +341,7 @@ Behind the scenes worker task (called services) are scheduled. The two primary o
         -   Seattle City District
         -   US Census track
         -   US Census block
-        -   regular hex grid (to be a heat map eventually, hopefull)
+        -   regular hex grid (to be a heat map eventually, hopefully)
 2.  Brett Miller's route mapper
     -   This is python code
 
@@ -353,69 +357,129 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
     -   There should be a front (nginx) and a Node supervisor.
     -   There should be logging (via Bunyan to DTrace)
 
-2.  Services
+2.  bq2geojson<a name='arch-bq2geojson'></a>
 
-    1.  bq2geojson
+    -   [ ] The maps should be in a CDN for speed of delivery
+    -   [X] The maps should be TopoJSON for smaller files
+        -   By <span class="timestamp-wrapper"><span class="timestamp">[2015-05-17 Sun]</span></span>, bq2geojson is producing TopoJSON.
+        -   [ ] some experimenting should be done to learn optimize those as is normally done (resolution vs speed of download, etc)
+    -   bq2geojson should be configurable via the command lie such that the destination of the
+        CSV files is modifiable, not hardwired. These internally computed directories are 
+        then passed to the Enquirer within which to do its thing: park files.
     
-        -   The maps should be in a CDN for speed of delivery
-        -   The maps should be TopoJSON for smaller files
+    -   <http://files.opentechinstitute.org/~kinkade/bq2geojson/README.md>
+    -   bq2geojson's README.md:
+        This is small Node.js application which aims to
+        make it relatively easy for just about anyone to fetch M-Lab
+        data from Google BigQuery and convert it into a format
+        (GeoJSON) that is easily usable by mapping software, Leaflet
+        in this particular case.
+    
+    1.  Scheduling
+    
+        New maps need to be generated on a regular basis (schedule to be determined, monthly seems to be what M-Lab as been doing but hourly would be interesting).
         
-        This might best be broken down into 2 parts:
+        AWS Lambda can be scheduled on a clock.
+        The scheduled task would start-up as scheduled, figure out what new maps need to be generated and
+        Would tickle the regularly running Node server to begin the fetch.
+        Alternatively, there may well be an EC2 instance dedicated to nothing but constantly generating maps, as it would be nice to constantly have very fresh maps.
+    
+    2.  Refactoring bq2geojson
+    
+        bq2geojson should be refactored:
         
-        1.  The enquirer
-        2.  The map maker
+        -   The main index.js should essentially just be a commandline tool.
+            -   Consider [using opimist, minimist, yargs, or commander or some other library](https://github.com/substack/node-optimist) to grunt the parsing task.
+        -   There should be a main module so that it can be called programmatically rather than just on the command line
+        -   There should be an Enquirer module.
+        -   There should be a MapMaker module.
         
-        The enquirer is that part which wakes up and makes the donuts &#x2013; the
+        This way the main file, index.js:
+        
+        -   Basically just parses command line options
+        -   Has the Enquirer get CSV files (possibly cached locally)
+        -   Feeds the CSV files to the MapMaker
+        
+        The Enquirer is that part which wakes up and is tasked to makes the donuts &#x2013; the
         donuts being CSV files resulting from a check with M-Lab to see if
         there is new data. If there is new data, that comes down from M-Lab
         (Big Query) as CSV files.
         
-        The enquirer should be configuable such that the destination of the
-        CSV files is modifiable, not hardwired.
-        
-        Perhaps the CSVs get stored in S3. In that case doing so could trigger
-        Lambdas which would be the map maker (Note Lambdas need to run in < 60 seconds
-        so there could well be a time constraint making this impossible).
+        With this refactoring, other Enquirers could be uses by
+        simply require()'ing a different module, say, one that
+        gets the CSV files out of AWS stores, instead of being hardwired
+        to BigQuery. At this point, perhaps bq2geojson would need to be renamed.
+    
+    3.  Triggering bq2geojson
+    
+        For the AWS deploy, perhaps the CSVs from get stored in S3. In that
+        case doing so could trigger Lambdas which would be the map maker (Note
+        Lambdas need to run in < 60 seconds so it may well be that the CSVs
+        need to be broken down into small chuncks.  This would allow for
+        parallel processing. There would be a two stage process first rows of
+        CSV are mapped to polygons, then the locally summarized by-polygon
+        aggregated would be reduce to a single aggregate value per
+        polygong. So this is map-reduce on Node via Lambda).
         
         And for folks who want to deploy in non AWS circumstances, there would
         be another doodad which simply combines the two together: run the
         enquirer and then have the map maker do its thing.  Point being that
         this variant is not dependent on AWS Lamba.
-        
-        1.  Generating maps
-        
-            The broadband performance maps are generated by \`bq2geojson\`. 
-            \`bq2geojson\` is from M-Lab and there is nothing Seattle specific about it.
-            Any real deploy of SEANetmap will hopefully have historical data from which to generate some maps, say one per month as was done in the bq2geojson demo.
-            For the Seattle situation we have historical data.
-            
-            There are two context whereby these broadband performance maps are generated:
-            
-            1.  Prepopulating the map sequence with multiple historical data maps.
-            2.  Updating the map sequence with new maps periodically.
-            
-            Both are done manually at this time. There should be an automatic process for both.
-            
-            For the deploy to AWS the maps will be generated on a schedule by [Lambda](http://aws.amazon.com/lambda/)
-            
-            > AWS Lambda functions can be triggered by external event timers, so functions can be run during regularly scheduled maintenance times or non-peak hours. For example, you can trigger an AWS Lambda function to perform nightly archive cleanups during non-busy hours.
-            
-            So, the workflow should look like:
-            
-            1.  new queries are run against BigQuery
-            2.  the resulting CSVs are translated in Lambda to TopoJSON
-            3.  the TopoJSON files are saved to S3
-            4.  the files are put on the CloudFront CDN
     
-    2.  Lookup service provider based on client IP
+    4.  Generating maps (the MapMaker)
     
-        -   <https://github.com/runk/node-maxmind>
+        The broadband performance maps are generated by \`bq2geojson\`. 
+        \`bq2geojson\` is from M-Lab and there is nothing Seattle specific about it.
+        Any real deploy of SEANetmap will hopefully have historical data from which to generate some maps, say one per month as was done in the bq2geojson demo.
+        For the Seattle situation we have historical data.
         
-            // Internet Service Provider (ISP) lookup
-            maxmind.init('/path/to/GeoISP.dat');
-            var org = maxmind.getIsp('66.6.44.4');
+        There are two context whereby these broadband performance maps are generated:
+        
+        1.  Pre-populating the map sequence with multiple historical data maps.
+        2.  Updating the map sequence with new maps periodically.
+        
+        Both are done manually at this time. There should be an automatic process for both.
+        
+        For the deploy to AWS the maps will be generated on a schedule by [Lambda](http://aws.amazon.com/lambda/)
+        
+        > AWS Lambda functions can be triggered by external event timers, so functions can be run during regularly scheduled maintenance times or non-peak hours. For example, you can trigger an AWS Lambda function to perform nightly archive cleanups during non-busy hours.
+        
+        So, the workflow should look like:
+        
+        1.  new queries are run against BigQuery
+        2.  the resulting CSVs are translated in Lambda to TopoJSON
+        3.  the TopoJSON files are saved to S3
+        4.  the files are put on the CloudFront CDN
 
-3.  SEANetMap data store
+3.  Lookup service provider based on client IP
+
+    MaxMind's machinery can determine the provider ID by the client's IP. See <https://www.maxmind.com/en/geoip-demo>
+    
+    The NodeJS code for this is: <https://github.com/runk/node-maxmind>
+    
+    With node-maxmind determining the provider is literally a one-liner:
+    
+        // Internet Service Provider (ISP) lookup
+        maxmind.init('/path/to/GeoISP.dat');
+        var org = maxmind.getIsp('66.6.44.4');
+    
+    1.  Aside: DNS names provide clues
+    
+        In case anyone cares, DNS names can also provide hints as to the provider (SEANetMap does not do that).
+        For example, although the following is not M-Lab related, consider this output from a [mtr](http://www.bitwizard.nl/mtr/):
+        
+            1. qwestmodem.domain.actdsltmp                                                                                       0.0%    20    3.4   3.8   1.8   9.5   2.5
+            2. tukw                                                                                                              0.0%    20   24.4  28.8  22.8  75.4  13.2
+            3. tukw                                                                                                              0.0%    20   23.7  24.9  22.2  40.2   3.9
+            4. sea-edge-12.inet.qwest.net                                                                                        0.0%    19   26.9  25.4  23.1  29.6   1.6
+            5. 63-158-222-114.dia.static.qwest.net                                                                               0.0%    19   23.6  24.4  22.7  28.7   1.4
+            6. 66.249.94.212                                                                                                     0.0%    19   26.4  28.2  23.1  68.8  10.9
+            7. 216.239.51.159                                                                                                    0.0%    19   23.3  24.2  22.7  27.7   1.3
+            8. clients4.google.com                                                                                               0.0%    19   28.7  24.7  23.2  30.7   2.0
+        
+        Point being, from the "qwest" info from DNS, this is a CenturyLink customer. It would be very nice to pre-set a users ISP details based on such trivial look-up conclusions.
+
+4.  SEANetMap data store
 
     1.  Status
     
@@ -441,7 +505,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
             concern in this project, especially if we **very clearly** ask the
             citizens for permission to store PII.
 
-4.  M-Lab interfacing
+5.  M-Lab interfacing
 
     There are two pieces of technology from M-Lab that are interesting for the
     purposes of SEANetMap acting as a client to M-Lab: bq2geojson and
@@ -494,7 +558,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
             -   Google returns a CSV file
             -   the file is converted from CSV to GeoJSON.
             -   Turf is used to hexbin the data.
-            -   The result is a set of static files, GeoJSON, one for each month requestd.
+            -   The result is a set of static files, GeoJSON, one for each month requested.
         
         -   The files sent from the server to the client, if they are actually GeoJSON
             then this seems like an excellent place to deploy TopoJSON. Hexes should be "compressable" about 6:1::GeoJSON:TopoJSON
@@ -512,7 +576,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
         -   <https://www.npmjs.com/package/python-shell>
         -   <http://ianhinsdale.com/code/2013/12/08/communicating-between-nodejs-and-python/>
 
-5.  M-Lab services
+6.  M-Lab services
 
     The project's wiki already has [a page of M-Lab related information](https://github.com/codeforseattle/seanetmap/wiki/MLab), which will
     not be repeated in this document since this document itself is to eventually
@@ -531,6 +595,8 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
     
         -   <https://github.com/m-lab/bq2geojson/blob/master/index.js#L160>
             -   seems NDT results are stored in table by year<sub>month</sub>.
+        -   M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
+            -   This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
 
 ## City of Seattle's deploy specific issues<a id="sec-1-6" name="sec-1-6"></a>
 
@@ -548,27 +614,7 @@ But again, it might be something for later when there is enough data to have a s
 Nonetheless, it is not critical or base simplicity so it is off the list for 1.0.x.
 If things go amazingly well, perhaps this could be a stretch goal. 
 
-### Automatic provider identification<a id="sec-1-7-2" name="sec-1-7-2"></a>
-
-M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
-
-This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
-
-Although the following is not M-Lab related, consider this output from a [mtr](http://www.bitwizard.nl/mtr/):
-
-    1. qwestmodem.domain.actdsltmp                                                                                       0.0%    20    3.4   3.8   1.8   9.5   2.5
-    2. tukw                                                                                                              0.0%    20   24.4  28.8  22.8  75.4  13.2
-    3. tukw                                                                                                              0.0%    20   23.7  24.9  22.2  40.2   3.9
-    4. sea-edge-12.inet.qwest.net                                                                                        0.0%    19   26.9  25.4  23.1  29.6   1.6
-    5. 63-158-222-114.dia.static.qwest.net                                                                               0.0%    19   23.6  24.4  22.7  28.7   1.4
-    6. 66.249.94.212                                                                                                     0.0%    19   26.4  28.2  23.1  68.8  10.9
-    7. 216.239.51.159                                                                                                    0.0%    19   23.3  24.2  22.7  27.7   1.3
-    8. clients4.google.com                                                                                               0.0%    19   28.7  24.7  23.2  30.7   2.0
-
-Point being, from the "qwest" info from DNS, this is a CenturyLink customer. It would be very nice to pre-set a users ISP details based on such trivial look-up conclusions.
-This is out of scope for 1.0.x. The user will have to identify their provider manually, initially.
-
-### Containerization<a id="sec-1-7-3" name="sec-1-7-3"></a>
+### Containerization<a id="sec-1-7-2" name="sec-1-7-2"></a>
 
 Post 1.0.x the code will be segregated into containerizable components suitable for
 deployment via Docker.  A Dockerized architecture is a good target for
@@ -579,7 +625,7 @@ It would be nice to do this for 1.0.x but time is very tight so there will have 
 This actually is not such a bad thing because the project is so nascent that the structure is still being explored.
 Long term though this is a goal.
 
-### User registration<a id="sec-1-7-4" name="sec-1-7-4"></a>
+### User registration<a id="sec-1-7-3" name="sec-1-7-3"></a>
 
 The first public release of the software for deployment via Seattle is explicitly to not have user registration.
 This is a defensive stance regarding 
@@ -603,7 +649,7 @@ Various features include:
 -   Have a "Remember me on this computer" toggle
     -   Have text making it clearn what "anonymous but remembered" means
 
-### Hosting of map data<a id="sec-1-7-5" name="sec-1-7-5"></a>
+### Hosting of map data<a id="sec-1-7-4" name="sec-1-7-4"></a>
 
 Eventually, if this take off there will be a lot of map tiles getting loaded from somewhere.
 If that is to continue and to happen in a performant way, that will have to be paid for.
