@@ -116,7 +116,7 @@ providers.
 
 Here is a screen shot of Amazon's AWS console, the home page for admins and owners inside AWS:
 
-![img](aws-console.png)
+![Lambda in AWS Console](https://github.com/codeforseattle/seanetmap/blob/master/docs/images/aws-console.png)
 
 Notice how Lambda is the second item, right after EC2 which is the core product of AWS. Lambda is that important, and currently a distinguishing feature of AWS over competitors.
 
@@ -179,7 +179,7 @@ to the back end, which for this project ends where the SEANetMap server acts as 
 
 "Front end" encompasses any HTML, CSS, and JavaScript sent over HTTP to a users browser.
 
-![img](over-the-net.jpg)
+![img](https://github.com/codeforseattle/seanetmap/blob/master/docs/images/over-the-net.jpg)
 
 The basic sequence overview from a network traffic view point is:
 
@@ -324,7 +324,7 @@ The basic sequence overview from a network traffic view point is:
 
 ### Back end<a id="sec-1-5-2" name="sec-1-5-2"></a>
 
-![img](backend-1.jpg)
+![img](https://github.com/codeforseattle/seanetmap/blob/master/docs/images/backend-1.jpg)
 
 At its core SEANetMap is a NodeJS application.
 In this diagram broadbandtogether.com is simply a dummy deploy site; SEANetMap will be deployed many places, including firstly by the City of Seattle.
