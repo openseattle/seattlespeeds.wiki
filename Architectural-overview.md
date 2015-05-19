@@ -4,11 +4,6 @@
 <ul>
 <li><a href="#sec-1">1. SEANetMap: Architecture</a>
 <ul>
-<li><a href="#sec-1-1">1.1. Document status</a>
-<ul>
-<li><a href="#sec-1-1-1">1.1.1. Version history</a></li>
-</ul>
-</li>
 <li><a href="#sec-1-2">1.2. Introduction</a></li>
 <li><a href="#sec-1-3">1.3. Caution regarding development risks</a>
 <ul>
@@ -40,41 +35,6 @@
 
 # SEANetMap: Architecture<a id="sec-1" name="sec-1"></a>
 
-## Document status<a id="sec-1-1" name="sec-1-1"></a>
-
-This is Draft 2015-05-16-01 of John Tigue's architectural overview of [the SEANetMap project](https://github.com/codeforseattle/seanetmap).
-
-The other documents in this set can be found in [the index](index.md).
-
-On Thursday, 2015-05-16 this document was migrated into the project's wiki.
-
-<https://github.com/codeforseattle/seanetmap/wiki/Architectural-overview>
-
-Feedback can be given (and is most welcome, email such to john@tigue.com).
-
-### Version history<a id="sec-1-1-1" name="sec-1-1-1"></a>
-
-The version are named with the pattern DATE-SERIAL, where DATE is of
-the from YYYY-MM-DD and SERIAL is a two digit code, reset to 0l each
-day. For example, 2015-05-04-01 is the first release of May 4th, 2015.
-
--   2015-05-05-01
-    -   First public release
-    -   A very rough draft, published simply to announce that work was proceeding on it.
--   2015-05-04-01
-    -   Linked via email
-    -   First version worth even reading. Represents a brain-dump by John Tigue after wrapping his head around the complete project scope, and not scope.
--   2015-05-05-01
-    -   cleaned up text
-    -   added more broadband provider names
-    -   fixed links
--   2015-05-07-01
-    -   First diagrams
-    -   A very rough draft, published simply to announce that work was proceeding on it.
--   2015-05-16-01
-    -   Dropping latest as plans seem to be changing and so leave this as a record before that.
--   2015-05-18-01
-    -   More flesh on various bones. bq2geojson
 
 ## Introduction<a id="sec-1-2" name="sec-1-2"></a>
 
