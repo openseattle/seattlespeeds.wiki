@@ -130,3 +130,6 @@ JFT was present. Talked to multiple people. They liked the idea. Hopefully a see
 
 ### [2015-05-14](#2015-05-14): Code for Seattle's Civic Hack Night
 JFT and Yonas Berhe were present. Eliot was on-boarded.
+
+### [2015-05-18]: Status meeting 
+City, M-Lab, and JFT meet to discuss the project status.
