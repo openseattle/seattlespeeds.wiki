@@ -4,6 +4,11 @@
 <ul>
 <li><a href="#sec-1">1. SEANetMap: Architecture</a>
 <ul>
+<li><a href="#sec-1-1">1.1. Document status</a>
+<ul>
+<li><a href="#sec-1-1-1">1.1.1. Version history</a></li>
+</ul>
+</li>
 <li><a href="#sec-1-2">1.2. Introduction</a></li>
 <li><a href="#sec-1-3">1.3. Caution regarding development risks</a>
 <ul>
@@ -34,6 +39,42 @@
 
 
 # SEANetMap: Architecture<a id="sec-1" name="sec-1"></a>
+
+## Document status<a id="sec-1-1" name="sec-1-1"></a>
+
+This is Draft 2015-05-16-01 of John Tigue's architectural overview of [the SEANetMap project](https://github.com/codeforseattle/seanetmap).
+
+The other documents in this set can be found in [the index](index.md).
+
+On Thursday, 2015-05-16 this document was migrated into the project's wiki.
+
+<https://github.com/codeforseattle/seanetmap/wiki/Architectural-overview>
+
+Feedback can be given (and is most welcome, email such to john@tigue.com).
+
+### Version history<a id="sec-1-1-1" name="sec-1-1-1"></a>
+
+The version are named with the pattern DATE-SERIAL, where DATE is of
+the from YYYY-MM-DD and SERIAL is a two digit code, reset to 0l each
+day. For example, 2015-05-04-01 is the first release of May 4th, 2015.
+
+-   2015-05-05-01
+    -   First public release
+    -   A very rough draft, published simply to announce that work was proceeding on it.
+-   2015-05-04-01
+    -   Linked via email
+    -   First version worth even reading. Represents a brain-dump by John Tigue after wrapping his head around the complete project scope, and not scope.
+-   2015-05-05-01
+    -   cleaned up text
+    -   added more broadband provider names
+    -   fixed links
+-   2015-05-07-01
+    -   First diagrams
+    -   A very rough draft, published simply to announce that work was proceeding on it.
+-   2015-05-16-01
+    -   Dropping latest as plans seem to be changing and so leave this as a record before that.
+-   2015-05-18-01
+    -   More flesh on various bones. bq2geojson
 
 ## Introduction<a id="sec-1-2" name="sec-1-2"></a>
 
@@ -203,7 +244,7 @@ The basic sequence overview from a network traffic view point is:
     -   Wave
     -   and Resellers?
     
-    See 1.5.2.3 for how the backend automatically identifies a users broadband provider.
+    See 1.5.2.4 for how the backend automatically identifies a users broadband provider.
     Even in the case that the broadband provider can be automatic identified, there are still cases where the user would want to override that.
     So there will always be a way for the user to specify their provider, and it will by default be set to what the server automatically determines via the MaxMind database.
     
@@ -357,7 +398,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
     -   There should be a front (nginx) and a Node supervisor.
     -   There should be logging (via Bunyan to DTrace)
 
-2.  bq2geojson<a name='arch-bq2geojson'></a>
+2.  bq2geojson
 
     -   [ ] The maps should be in a CDN for speed of delivery
     -   [X] The maps should be TopoJSON for smaller files
@@ -386,29 +427,32 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
     
     2.  Refactoring bq2geojson
     
-        bq2geojson should be refactored:
+        If bq2geojson could be refactored that would make it more useful in production.
         
-        -   The main index.js should essentially just be a commandline tool.
+        The refactoring would entail chunking the code into a module and 2 sub-modules: 
+        
+        -   The main index.js would essentially just be a command line options parser.
             -   Consider [using opimist, minimist, yargs, or commander or some other library](https://github.com/substack/node-optimist) to grunt the parsing task.
-        -   There should be a main module so that it can be called programmatically rather than just on the command line
-        -   There should be an Enquirer module.
-        -   There should be a MapMaker module.
+        -   The main module is what would normally be programmatically interacted with by index.js (i.e. var mlabProcessor = require('bq2geojson');) as well as by SEANetMap
+        -   The Enquirer (sub-)module fetches CSV files (possibly cached locally which is already working in the code) and stores them locally
+        -   The MapMaker (sub-)module would be told where to find the CSV files and then be tasked to turn them into aggregate report maps (GeoJSON or TopoJSON)
         
-        This way the main file, index.js:
+        For the default case, inside the Bq2Geojson module, it would require
+        the Enquirer and the MapMaker but there should also be a way to do
+        dependency injection on either or both.
         
-        -   Basically just parses command line options
-        -   Has the Enquirer get CSV files (possibly cached locally)
-        -   Feeds the CSV files to the MapMaker
-        
-        The Enquirer is that part which wakes up and is tasked to makes the donuts &#x2013; the
-        donuts being CSV files resulting from a check with M-Lab to see if
-        there is new data. If there is new data, that comes down from M-Lab
-        (Big Query) as CSV files.
+        The Enquirer is that part which wakes up and is tasked to makes the first round of donuts &#x2013; the
+        donuts in the first round being the CSV files from M-Lab central (BigQuery).
+        There is already a caching mechanism to prevent repeated fetching of the same data.
         
         With this refactoring, other Enquirers could be uses by
         simply require()'ing a different module, say, one that
         gets the CSV files out of AWS stores, instead of being hardwired
-        to BigQuery. At this point, perhaps bq2geojson would need to be renamed.
+        to BigQuery. (At this point, perhaps bq2geojson would need to be renamed.)
+        
+        The MapMaker is the core nugget. It having its own module would make things such that it 
+        could be directly worked with if, say, the server already has the CSVs and just
+        want to crank out some maps (no need for CLI parsing or Enquiring.)
     
     3.  Triggering bq2geojson
     
@@ -451,7 +495,23 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
         3.  the TopoJSON files are saved to S3
         4.  the files are put on the CloudFront CDN
 
-3.  Lookup service provider based on client IP
+3.  TopoJSON post-processing
+
+    With any animation, the more "frames in the movie" the better. For SEANetMap's animated test results maps the more frames the better. Currently SEANetMap only does one frame per month and it is already hitting some performance issues. When we get to daily or even hourly frames we will be crushed.
+    
+    Currently each time-frame in the movie is a TopoJSON file. These come out of Turf which does the grunt work of aggregating NDT test results by political boundary. Turf is outputing TopoJSON, which is a nice improvement over GeoJSON of earlier but for this discussion the difference is just an detail.
+    
+    The next step in the evolution would be to post-process the time-frame maps in order to remove the feature geometries and only use the feature's political boundary ID (US Census block group ID, City Council District ID, etc). Currently the geometries (which are the heavy part of Geo/TopoJSON files) are repeat in each time-frame map. The idea is to only download the geometries once, since they do not change from time-frame to time-frame. There is a huge optimization available here in both network and CPU load.
+    
+    So, there would be only one map with the (heavy) geometries and associated IDs. That map would have no performance report data in it &#x2013; it would just be a plain TopoJSON file with each feature having a well-known ID. All the time-frame maps would have the performance report data for that time period, but no geometries &#x2013; features would only be referenced by an ID. At this point the time-frame maps are really just JSON data-structs. They could even be CSVs but GeoJSON/TopoJSON is good enough and make the correspondence to the real Geo/TopoJSON files explicit and we do not need to come up with a CSV "schema."
+    
+    The client would read the time-frame report maps (or, for argument's sake, the CSVs but really don't because the Leaflet community will balk) and then change the color of the features on the cloropleth map to correspond to the report data (notice how Geo/TopoJSON maps are not being constantly re-parsed and rendered via the DOM, which has to be a good thing in terms of CPU load).
+    
+    This has massive implications for how the map animation code works i.e. this is a costly issue to implement &#x2013; a total rebuild of the map animation machinery. I would not be surprised if someone has already worked this out in a reusable fashion. If not then this is an extremely cool feature that the Leaflet community will be quite happy to use. I.e. high status for any motivated dev.
+    
+    For reference sake, here's the GeoJSON spec for the terms used above.
+
+4.  Lookup service provider based on client IP
 
     MaxMind's machinery can determine the provider ID by the client's IP. See <https://www.maxmind.com/en/geoip-demo>
     
@@ -479,7 +539,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
         
         Point being, from the "qwest" info from DNS, this is a CenturyLink customer. It would be very nice to pre-set a users ISP details based on such trivial look-up conclusions.
 
-4.  SEANetMap data store
+5.  SEANetMap data store
 
     1.  Status
     
@@ -505,7 +565,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
             concern in this project, especially if we **very clearly** ask the
             citizens for permission to store PII.
 
-5.  M-Lab interfacing
+6.  M-Lab interfacing
 
     There are two pieces of technology from M-Lab that are interesting for the
     purposes of SEANetMap acting as a client to M-Lab: bq2geojson and
@@ -576,7 +636,7 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
         -   <https://www.npmjs.com/package/python-shell>
         -   <http://ianhinsdale.com/code/2013/12/08/communicating-between-nodejs-and-python/>
 
-6.  M-Lab services
+7.  M-Lab services
 
     The project's wiki already has [a page of M-Lab related information](https://github.com/codeforseattle/seanetmap/wiki/MLab), which will
     not be repeated in this document since this document itself is to eventually
