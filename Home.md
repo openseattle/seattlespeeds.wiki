@@ -11,7 +11,7 @@ The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogeth
 - [Scope](#scope)
 - [Status and road map](#status)
 - [Calendar](#calendar)
-  - [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
+  - Nothing scheduled
   - [Archive of meetings](#history)
 
 ## Introduction<a name='introduction'></a>
@@ -133,3 +133,9 @@ JFT and Yonas Berhe were present. Eliot was on-boarded.
 
 ### [2015-05-18]: Status meeting 
 City, M-Lab, and JFT meet to discuss the project status.
+
+### [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
+- At Impact Hub
+- JFT and Seth Vincent attended
+- Map repos discussed
+- Repo admin issues
