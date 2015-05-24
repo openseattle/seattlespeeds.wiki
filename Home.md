@@ -13,10 +13,6 @@ The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogeth
 - [Scope](#scope)
 - [Status and road map](#status)
 
-## Introduction<a name='introduction'></a>
-Quoting the original meetup intro:
-> Code for Seattle is teaming up with M-Lab to work on a city broadband map for Seattle! The goal is to build an online tool for collecting and visualizing speed test data, and allowing citizens to easily compare internet options and costs.  
-
 ## Calendar<a name='calendar'></a>
 ### 2015-05-26: Status meeting
 - TBD
