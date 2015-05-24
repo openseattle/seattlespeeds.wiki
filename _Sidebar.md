@@ -2,6 +2,7 @@
 - **[[Home]]**
 - **[[Licensing]]**
 - **[[MLab]]**
+- **[[Archive of meetings]]**
 
 **Architecture**
 - **[[Architectural overview]]**
