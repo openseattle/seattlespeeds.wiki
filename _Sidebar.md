@@ -5,6 +5,7 @@
 
 **Architecture**
 - **[[Architectural overview]]**
+- **[[bq2geojson]]**
 - **[[Out of scope for v1.x]]**
 
 **Process**
