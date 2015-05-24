@@ -5,6 +5,7 @@
 
 **Architecture**
 - **[[Architectural overview]]**
+- **[[Out of scope for v1.x]]**
 
 **Process**
 - **[[Deployment guide]]**
