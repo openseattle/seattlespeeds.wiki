@@ -6,13 +6,6 @@ The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogeth
 
 (Note that the domain name broadbandtogether.com has no official connotations associated with it. It is simply a domain at which to demo the code.)
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Calendar](#calendar)
-- [Communication channels](#comms)
-- [Scope](#scope)
-- [Status and road map](#status)
-
 ## Calendar<a name='calendar'></a>
 ### 2015-05-26: Status meeting
 - TBD
