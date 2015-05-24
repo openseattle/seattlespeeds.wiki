@@ -1,5 +1,7 @@
 ![Code for Seattle](http://codeforseattle.org/images/logo-300x300.png)  
-This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/), which aims to crowd source network performance statistics for Seattle's broadband.
+This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/).
+**SEANetMap is web-based technology for communal situational awareness of the local broadband environment.
+Individuals run network performance tests, the City of Seattle collects the crowd sourced report data and provides reports on the quality of broadband service throughout the city, while protecting individuals privacy.
 
 The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogether.com])
 
