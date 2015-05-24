@@ -1,31 +1,3 @@
-<div id="table-of-contents">
-<h2>Table of Contents</h2>
-<div id="text-table-of-contents">
-<ul>
-<li><a href="#sec-1">1. SEANetMap: Architecture</a>
-<ul>
-<li><a href="#sec-1-2">1.2. Introduction</a></li>
-<li><a href="#sec-1-3">1.3. Caution regarding development risks</a>
-</li>
-<li><a href="#sec-1-4">1.4. Limitations</a></li>
-<li><a href="#sec-1-5">1.5. Project by component</a>
-<ul>
-<li><a href="#sec-1-5-1">1.5.1. Front end</a></li>
-<li><a href="#sec-1-5-2">1.5.2. Back end</a></li>
-</ul>
-</li>
-<li><a href="#sec-1-6">1.6. City of Seattle's deploy specific issues</a></li>
-
-</ul>
-</li>
-</ul>
-</div>
-</div>
-
-
-# SEANetMap: Architecture<a id="sec-1" name="sec-1"></a>
-
-
 ## Introduction<a id="sec-1-2" name="sec-1-2"></a>
 
 SEANetMap is a join project between M-Lab and Code for Seattle with
