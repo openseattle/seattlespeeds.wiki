@@ -43,7 +43,7 @@ The main communication channels at this time are:
 The main goal at this time is to bang out a Seattle specific site. Yet it is very clearly a longer term goal to have a codebase which can easily be deployed by other localities. This Seattle site will be useful for Seattle, but might best be viewed as the version 1.0 "one for the pan" as we warm up and learn what reusable code will look like and what feature it will have.
 
 ## Status<a name='status'></a>
-[Last updated 2015-05-24 by @JohnTigue]
+[Last updated 2015-05-24 by **[@JohnTigue](http://github.com/JohnTigue)**]
 
 The code is live at http://broadband together
 
