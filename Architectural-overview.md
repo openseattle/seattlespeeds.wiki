@@ -440,7 +440,3 @@ Both of the above hit M-Lab for data, one for routes and one for network perform
         -   M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
             -   This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
 
-## City of Seattle's deploy specific issues<a id="sec-1-6" name="sec-1-6"></a>
-
--   should "HTTPS only" be the rule as the White House is currently advocating?
-
