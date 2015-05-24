@@ -8,15 +8,23 @@ The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogeth
 
 ## Table of Contents
 - [Introduction](#introduction)
+- [Calendar](#calendar)
 - [Communication channels](#comms)
 - [Scope](#scope)
 - [Status and road map](#status)
-- [Calendar](#calendar)
-  - Nothing scheduled
 
 ## Introduction<a name='introduction'></a>
 Quoting the original meetup intro:
 > Code for Seattle is teaming up with M-Lab to work on a city broadband map for Seattle! The goal is to build an online tool for collecting and visualizing speed test data, and allowing citizens to easily compare internet options and costs.  
+
+## Calendar<a name='calendar'></a>
+### [2015-05-26] Status meeting
+
+
+### [2015-05-28](#2015-05-28): Code for Seattle's Civic Hack Night
+- Civic Hacking Night at The Ninkasi Better Living Room 
+- Thursday, May 28, 2015 6:00 PM to 9:00 PM
+- http://www.meetup.com/Code-for-Seattle/events/222697558/
 
 ## Communication channels<a name='comms'></a>
 The main communication channels at this time are:
@@ -60,7 +68,3 @@ The current milestone is simply the above tasks with a fully fleshed out dev and
 After that there would still be a LOT of work to do, which has not been well defined. Really what was just describe is just Step One: get the project unified and automatic.
 
 So no schedule, and no roadmap past the next corner. Yes, clearly we know where we want to go roughly but not with discrete actionable tasks that can be taken up in a loosely couple group.
-
-## Calendar<a name='calendar'></a>
-### 2015-05-
-
