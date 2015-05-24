@@ -2,7 +2,8 @@
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Code for Seattle](http://codeforseattle.org/). SEANetMap is web-based technology for communal situational awareness of the local broadband environment.
 Individuals run network performance tests, the City of Seattle collects the crowd sourced netword test data, and provides reports on the quality of broadband service throughout the city, while protecting individuals privacy.
 
-The code is demo'd live at [http://broadbandtogether.com](http://broadbandtogether.com])
+## Demo
+The latest release of the code is live at [http://broadbandtogether.com](http://broadbandtogether.com])
 
 (Note that the domain name broadbandtogether.com has no official connotations associated with it. It is simply a domain at which to demo the code.)
 
