@@ -6,7 +6,9 @@
 **Architecture**
 - **[[Architectural overview]]**
 - **[[JavaScript as platform]]**
-- **[[bq2geojson]]**
+- **[[Front end]]** 
+- **[[Back end]]**
+  - **[[bq2geojson]]**
 - **[[Out of scope for v1.x]]**
 
 **Process**
