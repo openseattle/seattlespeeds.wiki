@@ -98,6 +98,6 @@ project off the ground, on its own terms, with deployed client and server code.
 Yet from a longer term perspective that really is only Step One. Although
 clearly we know where we want to go roughly, many details need to be fleshed out.
 
-For simple organization, the following sub-sections are ordered from the front end (HTML and JavaScript running in a users web browser)
-to the back end, which for this project ends where the SEANetMap server acts as a client to M-Lab's servers.
-
+For further reading see
+- [[Front end]]
+- [[Back end]]
