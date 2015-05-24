@@ -58,7 +58,8 @@ It is not clear if anything SEANetMap related happened at that meeting. JFT was 
 
 
 ### [2015-05-18]: Status meeting 
-City, M-Lab, and JFT meet to discuss the project status.
+- Teleconfrence; Seattle attendees met in Office of Information Technology
+- The City, M-Lab, and JFT met to discuss the project status.
 
 ### [2015-05-21](#2015-05-21): Code for Seattle's Civic Hack Night
 - Civic Hacking Night at Impact Hub Seattle
