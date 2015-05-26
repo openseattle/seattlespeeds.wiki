@@ -1,4 +1,4 @@
-This page serves as a central clearing house for M-Lab related information relevant to the SEANetMap project.
+This page serves as a central clearing house for M-Lab (sorry, no dashes in page names in GitHub wikis) related information relevant to the SEANetMap project.
   
 If you are a developer looking for information on how to get started, check out [[Developer guide]].
 
