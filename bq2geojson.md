@@ -1,5 +1,18 @@
 bq2geojson is a core piece of technology in this project. Its main tasks are to pull data down from M-Lab's datastore (from Google BigQuery, as CSVs) and process that raw data into various reports.
 
+## Notes from status 05-18
+### bq2geojson
+- A refactor would be most useful, into 3 modules (as described in the architecture overview document)
+  - main  module which is how to programmatically use it, rather than only command-line interfacing
+  - Enquirer module: gets CSV files from *somewhere*
+  - MapMaper module: converts CSVs to TopoJSON aggregate reports
+- More command line options (e.g. a way to set var dirs, polygonType, polygonFiles, etc) will be needed for production
+  - without polygonFiles, cannot change which map to aggregate by
+  - The whole var properties should be rolled into the main config object which gets passed into the main module.
+  - capacity to request 2014-04 to 2015-04 i.e. cross calendar year boundaries
+- README could use an update (e.g. no mention of TopoJSON and how to set that) https://github.com/m-lab/bq2geojson
+
+
 ## Notes from [[Back end]]
 ### bq2geojson
 - regularly builds maps by querying M-Lab for its historical test results stored in Google Big Query.
