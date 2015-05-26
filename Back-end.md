@@ -129,35 +129,22 @@ High level
 As is the files do seem to load rather slowly but that could be a number of issues.
     
 ### Telescope
-    
-        <https://github.com/m-lab-tools/telescope>
-        Telescope is a Python library by M-Lab for querying their Google BigQuery datastore.
-        
-        -   This could be a way SEANetMap gets data out of M-Lab and stored locally.
-        
-        There are tools for Node to work with Python code, so the bridge could be made:
-        
-        -   <https://www.npmjs.com/package/python-shell>
-        -   <http://ianhinsdale.com/code/2013/12/08/communicating-between-nodejs-and-python/>
+- https://github.com/m-lab-tools/telescope
+- Telescope is a Python library by M-Lab for querying their Google BigQuery datastore.
+- This could be a way SEANetMap gets data out of M-Lab and stored locally.
+- There are tools for Node to work with Python code, so the bridge could be made:
+  - <https://www.npmjs.com/package/python-shell>
+  - <http://ianhinsdale.com/code/2013/12/08/communicating-between-nodejs-and-python/>
 
-7.  M-Lab services
-
-    The project's wiki already has [a page of M-Lab related information](https://github.com/codeforseattle/seanetmap/wiki/MLab), which will
-    not be repeated in this document since this document itself is to eventually
-    be a page in that wiki.
+## M-Lab services
+The project's wiki already has [a page of M-Lab related information (https://github.com/codeforseattle/seanetmap/wiki/MLab), which will not be repeated in this document since this document itself is to eventually be a page in that wiki.
     
-    SEANetMap is only a client of M-Lab's data. It does not tightly
-    integrate with M-Lab servers and data store.  NDTP tests are run
-    against M-Lab server (for setting up and managing the test and pumping
-    test data through pipes). The bulk of the test result data is stored
-    in M-Lab.
+SEANetMap is only a client of M-Lab's data. It does not tightly integrate with M-Lab servers and data store.  NDTP tests are run against M-Lab server (for setting up and managing the test and pumping test data through pipes). The bulk of the test result data is stored in M-Lab.
     
-    SEANetMap stores additional information, linked to the tests, in its own datastore. 
-    This includes PII which is intentionally not gather by M-Lab for reason relating to privacy concerns in the context of intrusive governments in certain parts of the world.
+SEANetMap stores additional information, linked to the tests, in its own datastore. This includes PII which is intentionally not gather by M-Lab for reason relating to privacy concerns in the context of intrusive governments in certain parts of the world.
     
-    1.  Notes on M-Lab DB schema
-    
-        -   <https://github.com/m-lab/bq2geojson/blob/master/index.js#L160>
-            -   seems NDT results are stored in table by year<sub>month</sub>.
-        -   M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
-            -   This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
+### Notes on M-Lab DB schema
+- https://github.com/m-lab/bq2geojson/blob/master/index.js#L160
+- seems NDT results are stored in table by year_month
+- M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
+- This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
