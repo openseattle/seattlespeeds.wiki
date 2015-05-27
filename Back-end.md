@@ -47,27 +47,7 @@ For example, although the following is not M-Lab related, consider this output f
 8. clients4.google.com                  0.0%    19   28.7  24.7  23.2  30.7   2.0
 ```        
 Point being, from the "qwest" info from DNS, this is a CenturyLink customer. It would be very nice to pre-set a users ISP details based on such trivial look-up conclusions.
-
-## SEANetMap data store
-### Status
-- This is rather undefined at this time.
-- A SQLite database is initialized but it is not known at this time what is being done with it, if anything.
-- Main issue currently is [codeforseattle/seanetmap#4](https://github.com/codeforseattle/seanetmap/issues/4).
-- [per-nilsson is on this front](https://github.com/codeforseattle/seanetmap/issues/4#issuecomment-95782804): "I'll take this on. Will store JSON in a text column in a sqlite database for now."
-- Currently, there is a minimal database:  essentially just one table for storing JSON of test
--  [seanetmap/setup-db.js(https://github.com/codeforseattle/seanetmap/blob/b4e1cf173427f428f6d0d87d39fb5e864c1e3a23/setup-db.js)
-```        
-dbConnection.run('CREATE TABLE test_results (json_data TEXT, ip_address TEXT, created_at TEXT)');
-```        
--  As of 2015-04-23, DB set up is documented in [the README](https://github.com/codeforseattle/seanetmap/commit/bede4f73689d165e239fc31fad0655fc0e42e814).
     
-### Possible directions
-- Might be PostgreSQL eventually but sqlite at this time
-  - http://postgis.net/
-  - Sounds like this is what M-Lab is using 
-- Mongo is used for this as well, although recent releases of PostgreSQL make it less important.
-- We really don't know what data will be stored beyond what M-Lab keeps. They intentionally do not store PII, while that may not be a concern in this project, especially if we **very clearly** ask the citizens for permission to store PII.
-
 ## M-Lab interfacing
 There are two pieces of technology from M-Lab that are interesting for the purposes of SEANetMap acting as a client to M-Lab: [[bq2geojson]] and Telescope.  The former is Node code so it would seem to be a natural fit for SEANetMap, while the latter is Python code but is more mature code, lower level, and broader in scope. It would seem that both will be used.
     
@@ -91,3 +71,27 @@ SEANetMap stores additional information, linked to the tests, in its own datasto
 - seems NDT results are stored in table by year_month
 - M-Lab stores route information (Paris traceroute) gathered during the NDTP tests.
 - This information includes identifying information of the various routers that the TCP/IP packets pass through between the test client and server.
+
+## M-Lab IT-VM status
+- M-Lab is completing work on an easily deployable virtual machine to provide a stable platform for ingesting data from Big Query into a Postgres data store and provide a web API to back visualizations and content. 
+- This VM will become part of an "M-Lab Integration Toolkit", and thus we will refer to this sub-project as the M-Lab Integration Toolkit VM (M-Lab IT-VM).
+- The M-Lab IT-VM is intended as a portable, configurable, postgres backed VM, allowing M-Lab partners to easily deploy a web portal showing M-Lab data and provide their audiences with test integrations and data visualizations.
+- M-Lab is tracking this sub-project here: https://github.com/dwins/piecewise
+
+**A basic feature list includes:**
+* Setup scripts based on an Ansible "playbook" that prepares a Postgres database and python webserver on a single machine. (completed)
+* An accompanying Vagrant configuration file automates the creation of a local virtual machine using the playbook. (completed)
+* Data collection is based on a configuration file which includes the region where data should be collected, Google API account, etc.
+* Python module called 'piecewise.' is doing the heavy lifting of data collection, aggregation, and statistics. 
+
+### Status
+* Completed configurability work with example configuration
+* Building on configurability infrastructure, refactored web API for extensibility - no new web code should be needed for statistics that are added in the future.
+* Mostly finished median calculation 
+* Began work on Maxmind ISP identification.
+* VM created to publish a test instance and coordinate integration of SEAnet work
+
+### Piecewise
+Piecewise defines an "Aggregate" concept which represents a statistic such that the computed statistics over subpopulations can be combined to get the same statistic computed over the combined population.  \For example, if we have the minimum RTT aggregated by minute, we can find the hourly minimum by considering only the minutely values. Piecewise uses these aggregate definitions to fetch values from BigQuery (via an API account), insert the aggregated results into Postgres, and then combine them on the fly when querying.
+* Piecewise has been tested with minimum RTT and average RTT statistics. 
+* Piecewise has two executable modules (piecewise.ingest and piecewise.query) which have been use for ad-hoc testing
