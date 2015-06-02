@@ -62,11 +62,12 @@ There are two pieces of technology from M-Lab that are interesting for the purpo
 ## M-Lab services
 [[Piecewise]] is a configured VM and in it a Postgres setup for locally caching and munging M-Lab data. Piecewise is the back end for SEANetMap.
 
-The project's wiki already has [a page of M-Lab related information (https://github.com/codeforseattle/seanetmap/wiki/MLab), which will not be repeated in this document since this document itself is to eventually be a page in that wiki.
-    
 SEANetMap is only a client of M-Lab's data. It does not tightly integrate with M-Lab servers and data store.  NDTP tests are run against M-Lab server (for setting up and managing the test and pumping test data through pipes). The bulk of the test result data is stored in M-Lab.
     
-SEANetMap stores additional information, linked to the tests, in its own datastore. This includes PII which is intentionally not gather by M-Lab for reason relating to privacy concerns in the context of intrusive governments in certain parts of the world.
+SEANetMap stores additional information in its own datastore ("tables") related to the Piecewise datastore. This information is linked to the M-Lab test results by test ID. SEANetMap's data includes PII which is intentionally not gather by M-Lab for reason relating to privacy concerns in the context of intrusive governments in certain parts of the world. For example, SEANetMap stores the map coordinates of test results in a higher resolution than M-Lab does. That resolution of data is needed to create maps of, say, test results aggregated by US Census block group. That level of mapping is intentionally not recorded in M-Lab's main datastore in Google BigQuery, for social not technical reason.
+
+See this wiki's main page on [[M-Lab|MLab]], for more M-Lab info that relates to SEANetMap.
+ 
     
 ### Notes on M-Lab DB schema
 - https://github.com/m-lab/bq2geojson/blob/master/index.js#L160
