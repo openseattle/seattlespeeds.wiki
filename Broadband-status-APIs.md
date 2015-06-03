@@ -1,4 +1,6 @@
-The Broadband Status APIs are simply URLs to the web pages where the various reports can be found. 
+The Broadband Status APIs are simply URLs to the web pages where the various reports can be found. The Broadband Status APIs provide services like "list all the reports available for the month of 2015-02" or "give me all report data for region XYZ's DSL for the last 4 months." 
+
+Broadband Status APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol APIs, where actual IP packets are being crafted via WebSockets APIs. These Broadband Status APIs are the APIs where the reports can be found, not actual tests performed. 
 
 ## Web app APIs 
 Depending on what HTTP Accepts headers a client sends while requesting a report will determine the format of the information. The default (no header) is html for a browser, which will also spin up the SPA if the pages is being read by a browsers. If it is being read by a crawling spider then the spider will simply traverse all the links in the HTML pages (read: HATEOS for SEO) and be able to index the info in the site. 
