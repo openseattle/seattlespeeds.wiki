@@ -112,51 +112,44 @@ Leaflet, which the project uses.
 
 The small catch is that: "You will also need to have the Google Cloud SDK installed."
 
-1.  Command line interface
-
-    From reading [the source](https://github.com/m-lab/bq2geojson/blob/master/index.js), the following can be determine:
+####  Command line interface
+From reading [the source](https://github.com/m-lab/bq2geojson/blob/master/index.js), the following can be determine:
+- process.argv[0]: node or iojs
+- process.argv[1]: index.js
+- process.argv[2]: 4 digit year, required ('The first argument must be a year.')
+- process.argv[3]: months, "Validate the month arguments passed, else populate months[] with 01-12."
+  - README.md: "You may also pass a series of months, with leading zeros for months with only one number (e.g., 01 03 08 11)"
     
-    -   process.argv[0]: node or iojs
-    -   process.argv[1]: index.js
-    -   process.argv[2]: 4 digit year, required ('The first argument must be a year.')
-    -   process.argv[3]: months, "Validate the month arguments passed, else populate months[] with 01-12."
-        -   README.md: "You may also pass a series of months, with leading zeros for months with only one number (e.g., 01 03 08 11)"
-    
-    The CLI as is can only work within a single calendar year. Crossing New Year's Eve requires separate runs:
-    
+The CLI as is can only work within a single calendar year. Crossing New Year's Eve requires separate runs:
+```    
         // The year will never change for a given run, so loop through all the months
         // and use the year_month combination to determine which tables to query in
         // BigQuery, and also use it for the directory structure that gets created.
-    
-    An example year_month string would be 2015_01 = January 2015. Those strings are then
-    substituted for the placeholder, TABLENAME, which can be found in the 2 query files
-    in [the repo](https://github.com/m-lab/bq2geojson/tree/master/bigquery). These strings will also appear in the generated aggregate report maps, e.g.
-    2015_01-seattle_council_districts.topojson
+```    
+An example year_month string would be 2015_01 = January 2015. Those strings are then substituted for the placeholder, TABLENAME, which can be found in the 2 query files in [the repo](https://github.com/m-lab/bq2geojson/tree/master/bigquery). These strings will also appear in the generated aggregate report maps, e.g. 2015_01-seattle_council_districts.topojson
 
-2.  The downloaded CSVs
-
-    The BigQuery downloaded files are download.csv and upload.csv, one for each month.
+#### The downloaded CSVs
+The BigQuery downloaded files are download.csv and upload.csv, one for each month.
     
-    Here's the head of one upload.csv (these weigh in around 200Kb):
-    
+Here's the head of one upload.csv (these weigh in around 200Kb):
+```    
         latitude,longitude,upload_throughput
         44.85580062866211,-93.44080352783203,513.7450019704598
         37.4192008972168,-122.05740356445312,33.30774253284909
         44.85580062866211,-93.44080352783203,498.4177180555577
-    
-    Here's the head of a download.csv (2014_01.USA weighting in at 27M):
-    
+```    
+Here's the head of a download.csv (2014_01.USA weighting in at 27M):
+```    
         latitude,longitude,download_throughput,rtt_average
         38.0,-97.0,15.156919808484712,217.20404411764707
         41.2307014465332,-96.1177978515625,51.68196745215808,228.30506058446187
         38.0,-97.0,1.0033897815333659,320.63157894736844
+```    
+It would seem there is some room to optimize this process.
+- Do we really need that many digits?
     
-    It would seem there is some room to optimize this process.
-    
-    -   Do we really need that many digits?
-    
-    bq2geojson does have a cache mechanism:
-    
+bq2geojson does have a cache mechanism:
+```    
         try {
                 fs.statSync(path).isFile();
                 console.log('* CSV file ' + path + ' already exists. Skipping ...'); 
@@ -166,50 +159,46 @@ The small catch is that: "You will also need to have the Google Cloud SDK instal
                         throw err;
                 }
         }
-
-3.  The query files
-
-    There are two SQL-like query files that get sent to BigQuery, one for upload info (bq_upload-dist) and one for download data (bq_download-dist).
-    The can be found in the repo at: <https://github.com/m-lab/bq2geojson/tree/master/bigquery>
+```
+#### The query files
+There are two SQL-like query files that get sent to BigQuery, one for upload info (bq_upload-dist) and one for download data (bq_download-dist).The can be found in the repo at: <https://github.com/m-lab/bq2geojson/tree/master/bigquery>
     
-    Both bq_upload-dist and bq_download-dist have a placeholder TABLENAME which bq2geojson will substitute while running. No need to manually manipulate that.
+Both bq_upload-dist and bq_download-dist have a placeholder TABLENAME which bq2geojson will substitute while running. No need to manually manipulate that.
     
-    Both bq_upload-dist and bq_download-dist have 3 (identical in each file) placeholder:
+Both bq_upload-dist and bq_download-dist have 3 (identical in each file) placeholder:
+- '&lt;country_code>'
+- '&lt;region_state>'
+- '&lt;<city>'
     
-    -   '<country_code>'
-    -   '<region_state>'
-    -   '<city>'
+For the Seattle case those should be set as follows, manually once:
+- '&lt;country_code>' gets set to 'USA'
+- '&lt;region_state>' gets set to 'WA'
+- '&lt;city>'gets set to 'Seattle'
     
-    For the Seattle case those should be set as follows, manually once:
-    
-    -   '<country_code>' gets set to 'USA'
-    -   '<region_state>' gets set to 'WA'
-    -   '<city>'gets set to 'Seattle'
-    
-    So originally then end of bq_download-dist looks like:
-    
-             web100_log_entry.snap.SndLimTimeSnd) < 3600000000
+So originally then end of bq_download-dist looks like:
+```    
+web100_log_entry.snap.SndLimTimeSnd) < 3600000000
         AND connection_spec.client_geolocation.country_code3 = '<country_code>'
         AND connection_spec.client_geolocation.region = '<region_state>'
         AND connection_spec.client_geolocation.city = '<city>'
-    
-    Which should be set to:
-    
-            web100_log_entry.snap.SndLimTimeSnd) < 3600000000
+```    
+Which should be set to:
+```    
+web100_log_entry.snap.SndLimTimeSnd) < 3600000000
         AND connection_spec.client_geolocation.country_code3 = 'USA'
         AND connection_spec.client_geolocation.region = 'WA'
         AND connection_spec.client_geolocation.city = 'Seattle'
+```    
+Do the same for bq_upload-dist.
     
-    Do the same for bq_upload-dist.
-    
-    If you look at the code, you will find this:
-    
-        var downQuery = fs.readFileSync('bigquery/bq_download', encoding='utf8')
+If you look at the code, you will find this:
+```    
+var downQuery = fs.readFileSync('bigquery/bq_download', encoding='utf8')
                 .replace('TABLENAME', subDir);
-        var upQuery = fs.readFileSync('bigquery/bq_upload', encoding='utf8')
+var upQuery = fs.readFileSync('bigquery/bq_upload', encoding='utf8')
                 .replace('TABLENAME', subDir);
-    
-    Point is the files should be renamed to bq_upload and bq_download.
+```    
+Point is the files should be renamed to bq_upload and bq_download.
 
 ### Telescope<a id="sec-1-5-3" name="sec-1-5-3"></a>
 
