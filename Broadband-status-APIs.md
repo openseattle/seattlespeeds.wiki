@@ -1,0 +1,4 @@
+SEANetMap has a (SPA)[http://en.wikipedia.org/wiki/Single-page_application] client, codenamed Seanette.
+Seanette, populates its UI using data it gets from the Broadband Status APIs. The APIs have a dual-rendering HATEOAS structure. 
+- `dual-rendering` means the APIs are served over HTTP as both JSON and XML. Both renderings are complete, separate mirrors of each other (no half-JSON/half-XML intermixing) i.e. they are simply 2 serialized renderings of the same abstract data model.
+- `HATEOAS` means the the full map of all information publicly available in a SEANetMap server can be navigated by traversing links between the full set of public URLs. (This is implemented in a HTTP cache friendly fashion.)
