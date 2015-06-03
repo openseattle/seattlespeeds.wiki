@@ -8,6 +8,7 @@
 - **[[Architectural overview]]**
 - **[[JavaScript as platform]]**
 - **[[Front end]]** 
+  - **[[Seanette]]**
 - **[[Back end]]**
   - **[[Broadband status APIs]]**
   - **[[bq2geojson]]**
