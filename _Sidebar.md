@@ -10,6 +10,7 @@
 - **[[Front end]]** 
 - **[[Back end]]**
   - **[[bq2geojson]]**
+  - **[[Piecewise]]**
 - **[[Out of scope for v1.x]]**
 
 **Process**
