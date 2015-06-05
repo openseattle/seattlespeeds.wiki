@@ -21,3 +21,7 @@
 Piecewise defines an "Aggregate" concept which represents a statistic such that the computed statistics over subpopulations can be combined to get the same statistic computed over the combined population.  \For example, if we have the minimum RTT aggregated by minute, we can find the hourly minimum by considering only the minutely values. Piecewise uses these aggregate definitions to fetch values from BigQuery (via an API account), insert the aggregated results into Postgres, and then combine them on the fly when querying.
 * Piecewise has been tested with minimum RTT and average RTT statistics. 
 * Piecewise has two executable modules (piecewise.ingest and piecewise.query) which have been use for ad-hoc testing
+
+## Open questions
+- Will Turf still be needed server-side to do things like "this point is in this GeoJSON polygon."
+- 
