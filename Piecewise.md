@@ -23,5 +23,5 @@ Piecewise defines an "Aggregate" concept which represents a statistic such that 
 * Piecewise has two executable modules (piecewise.ingest and piecewise.query) which have been use for ad-hoc testing
 
 ## Open questions
+[Just notes from JFT]
 - Will Turf still be needed server-side to do things like "this point is in this GeoJSON polygon."
-- 
