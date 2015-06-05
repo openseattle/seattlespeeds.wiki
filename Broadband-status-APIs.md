@@ -14,7 +14,7 @@ The web page widget part of the SEANetMap project is called [[seanette]], which 
 ## Web app APIs 
 Depending on what HTTP Accepts headers a client sends while requesting a report will determine the format of the information. The default (no header) is html for a browser, which will also spin up the SPA if the pages is being read by a browsers. If it is being read by a crawling spider then the spider will simply traverse all the links in the HTML pages (read: HATEOS for SEO) and be able to index the info in the site. 
 
-If the client Accepts: JSON then JSON is returned. (**This has to be implemented in a HTTP cache friend fashion**)
+If the client Accepts: JSON then JSON is returned. (**This has to be implemented in a HTTP cache friend fashion** So, using the same URLs for JSON and XML docs might not be the wisest choice. Have to check into how well caches are behaving these days.)
 
 The HTML pages are generated from the Broadband Status APIs, specifically the XML output version of APIs.
 
