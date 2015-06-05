@@ -138,7 +138,7 @@ Here's the head of one upload.csv (these weigh in around 200Kb):
         37.4192008972168,-122.05740356445312,33.30774253284909
         44.85580062866211,-93.44080352783203,498.4177180555577
 ```    
-Here's the head of a download.csv (2014_01.USA weighting in at 27M):
+Here's the head of a download.csv (e.g. 2014_01.USA weighing in at 27M, but that is ALL of the US so an orange apple this one):
 ```    
         latitude,longitude,download_throughput,rtt_average
         38.0,-97.0,15.156919808484712,217.20404411764707
