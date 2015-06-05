@@ -2,7 +2,7 @@ The Broadband Status APIs are simply URLs to the web pages where the various rep
 
 Broadband Status APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol APIs, where actual IP packets are being crafted via WebSockets APIs. These Broadband Status APIs are the APIs where the reports can be found, not actual tests performed. 
 
-## seanette: the client widget (is a SPA)
+## seanette: the client ref impl
 The web page widget part of the SEANetMap project is called [[seanette]], which is an HTML-embeddable client-site only JavaScript app/widget. [[seanette]] is a JavaScript [SPA](http://en.wikipedia.org/wiki/Single-page_application) client which populates its UI using data it gets from the Broadband Status APIs. So, seanette can be seen as the reference implementation client for these APIs.
 
 ## Naming
@@ -22,4 +22,24 @@ The HTML pages are generated from the Broadband Status APIs, specifically the XM
 The APIs have a dual-rendering HATEOAS structure. 
 - `dual-rendering` means the APIs are served over HTTP as both JSON and XML. Both renderings are complete, separate mirrors of each other (no half-JSON/half-XML intermixing) i.e. they are simply 2 serialized renderings of the same abstract data model.
 - `HATEOAS` means the the full map of all information publicly available in a SEANetMap server can be navigated by traversing links between the full set of public URLs. (This is implemented in a HTTP cache friendly fashion.)
+
+## Specific APIs
+[This is just a whiteboard capture of early ideas. Nothing solid about the URLs, just exploring what needs to be explored.]
+
+- netstatmap/v1
+  - by-map
+  - by-provider
+  - by-site
+    - site-basket (useful for detecting patterns across a site or group of site)
+  
+### Examples
+All of Seattle, by City Council District, for June of 2015:
+```
+netstatmap/v1/by-map/seattle-city-council-2015/2015/06
+```
+
+All of Seattle, by US Census block group, for June 2nd, 2015, 5pm to 6pm:
+```
+netstatmap/v1/by-map/seattle-city-council-2015/2015/06/02/1700
+```
 
