@@ -2,6 +2,11 @@ The Broadband Status APIs are simply URLs to the web pages where the various rep
 
 Broadband Status APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol APIs, where actual IP packets are being crafted via WebSockets APIs. These Broadband Status APIs are the APIs where the reports can be found, not actual tests performed. 
 
+## Naming
+- "SEANetMap APIs" is completely not self-descriptive to anyone except developers reading this wiki.
+- In 2015-06, we moved to "Broadband Status APIs". That was much better than what went before, but feedback was that "broadband" is just a silly marketing term. That is it but marketing has its purposes. So naming will probably move on to something like "NetStatMap APIs" (the idea being that this projects domain will always be network status, rendered on maps. (Note as of this writing in 2015-06, SEANetMap is only doing physical mapping. There is not yet any logical network views. When Brett Miller's work gets added into the mix we will have both covered.)
+- Any suggestions are welcome (just add them right here in this wiki)
+
 ## Web app APIs 
 Depending on what HTTP Accepts headers a client sends while requesting a report will determine the format of the information. The default (no header) is html for a browser, which will also spin up the SPA if the pages is being read by a browsers. If it is being read by a crawling spider then the spider will simply traverse all the links in the HTML pages (read: HATEOS for SEO) and be able to index the info in the site. 
 
