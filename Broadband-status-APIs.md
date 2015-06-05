@@ -40,6 +40,6 @@ netstatmap/v1/by-map/seattle-city-council-2015/2015/06
 
 All of Seattle, by US Census block group, for June 2nd, 2015, 5pm to 6pm:
 ```
-netstatmap/v1/by-map/seattle-city-council-2015/2015/06/02/1700
+netstatmap/v1/by-map/seattle-2010-us-census-block-groups/2015/06/02/1700
 ```
 
