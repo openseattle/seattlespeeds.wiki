@@ -1,4 +1,4 @@
-The Broadband Status APIs are simply URLs to the web pages where the various reports can be found. The Broadband Status APIs provide services like "list all the reports available for the month of 2015-02" or "give me all report data for region XYZ's DSL for the last 4 months." 
+The Network Status Map APIs (NetStatMap APIs) are simply URLs to the web pages where the various reports can be found. The Broadband Status APIs provide services like "list all the reports available for the month of 2015-02" or "give me all report data for region XYZ's DSL for the last 4 months." 
 
 Broadband Status APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol APIs, where actual IP packets are being crafted via WebSockets APIs. These Broadband Status APIs are the APIs where the reports can be found, not actual tests performed. 
 
