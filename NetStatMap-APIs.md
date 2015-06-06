@@ -1,6 +1,6 @@
-The Network Status Map APIs (NetStatMap APIs) are simply URLs to the web pages where the various reports can be found. The Broadband Status APIs provide services like "list all the reports available for the month of 2015-02" or "give me all report data for region XYZ's DSL for the last 4 months." 
+The Network Status Map APIs (NetStatMap APIs) are simply URLs to the web pages where the various reports can be found. The NetStatMap APIs provide services like "list all the reports available for the month of 2015-02" or "give me all report data for region XYZ's DSL for the last 4 months." 
 
-Broadband Status APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol APIs, where actual IP packets are being crafted via WebSockets APIs. These Broadband Status APIs are the APIs where the reports can be found, not actual tests performed. 
+NetStatMap APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol and APIs, where actual IP packets are being crafted via WebSockets APIs. These NetStatMap APIs are the APIs where the reports can be found, not actual tests performed. 
 
 ## seanette: the client ref impl
 The web page widget part of the SEANetMap project is called [[seanette]], which is an HTML-embeddable client-site only JavaScript app/widget. [[seanette]] is a JavaScript [SPA](http://en.wikipedia.org/wiki/Single-page_application) client which populates its UI using data it gets from the Broadband Status APIs. So, seanette can be seen as the reference implementation client for these APIs.
@@ -10,6 +10,13 @@ The web page widget part of the SEANetMap project is called [[seanette]], which 
 - **"Broadband Status APIs"** was adopted in 2015-06. That was much better than what went before, but feedback was that "broadband" is just a silly marketing term. That is it but marketing has its purposes. 
 - **"NetStatMap APIs"** or such might be the next step, the idea being that this projects domain will always be network status, rendered on maps. (Note as of this writing in 2015-06, SEANetMap is only doing physical mapping. There is not yet any logical network views. When Brett Miller's work gets added into the mix we will have both covered.)
 - Any suggestions are welcome (just add them right here in this wiki)
+
+## Requirements
+- The APIs should address network maps both physical and logical (e.g. by IP address)
+- The APIs should be expressible in JSON, XML, and HTML.
+- The APIs should be federatable. If, say, Seattle and Portland both deploy separately, the info should be mergable 
+- The APIs should be applicable to any global political boundaries.
+
 
 ## Web app APIs 
 Depending on what HTTP Accepts headers a client sends while requesting a report will determine the format of the information. The default (no header) is html for a browser, which will also spin up the SPA if the pages is being read by a browsers. If it is being read by a crawling spider then the spider will simply traverse all the links in the HTML pages (read: HATEOS for SEO) and be able to index the info in the site. 
