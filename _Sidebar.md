@@ -10,7 +10,7 @@
 - **[[Front end]]** 
   - **[[Seanette]]**
 - **[[Back end]]**
-  - **[[Broadband status APIs]]**
+  - **[[NetStatMap APIs]]**
   - **[[bq2geojson]]**
   - **[[Piecewise]]**
 - **[[Out of scope for v1.x]]**
