@@ -16,7 +16,7 @@ The web page widget part of the SEANetMap project is called [[seanette]], which 
 - The APIs should be expressible in JSON, XML, and HTML.
 - The APIs should be federatable. If, say, Seattle and Portland both deploy separately, the info should be mergable 
 - The APIs should be applicable to any global political boundaries.
-
+- The URLs in the APIs should be human readable, such that non-technical reader could quickly get an idea of what information is being provided by the APIs.
 
 ## Web app APIs 
 Depending on what HTTP Accepts headers a client sends while requesting a report will determine the format of the information. The default (no header) is html for a browser, which will also spin up the SPA if the pages is being read by a browsers. If it is being read by a crawling spider then the spider will simply traverse all the links in the HTML pages (read: HATEOS for SEO) and be able to index the info in the site. 
