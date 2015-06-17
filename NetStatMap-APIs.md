@@ -2,10 +2,13 @@ The Network Status Map APIs (NetStatMap APIs) are simply URLs to the web pages w
 
 NetStatMap APIs are simply for high level report info. The APIs are available in both JSON and HTML/XML, designed to be served up over HTTP. This is not low-level stuff like with the NDT test protocol and APIs, where actual IP packets are being crafted via WebSockets APIs. These NetStatMap APIs are the APIs where the reports can be found, not actual tests performed. 
 
+The NetStatMap APIs are simply the programmatic mechanism by which reports are generated. Say there were laws requiring certain levels of network quality. The NetStatMap APIs can be used to generate the report for monitoring compliance with (not yet) said laws.
+
 ## seanette: the client ref impl
 The web page widget part of the SEANetMap project is called [[seanette]], which is an HTML-embeddable client-site only JavaScript app/widget. [[seanette]] is a JavaScript [SPA](http://en.wikipedia.org/wiki/Single-page_application) client which populates its UI using data it gets from the Broadband Status APIs. So, seanette can be seen as the reference implementation client for these APIs.
 
 ## Naming
+- ("Net Quality" might be worth considering. "Stat" is now "Quality" can be a report over time.)
 - **"SEANetMap APIs"** is completely not self-descriptive to anyone except developers reading this wiki. So it does not make for a good name for anyone else outside the project.
 - **"Broadband Status APIs"** was adopted in 2015-06. That was much better than what went before, but feedback was that "broadband" is just a silly marketing term. That is it but marketing has its purposes. 
 - **"NetStatMap APIs"** or such might be the next step, the idea being that this projects domain will always be network status, rendered on maps. (Note as of this writing in 2015-06, SEANetMap is only doing physical mapping. There is not yet any logical network views. When Brett Miller's work gets added into the mix we will have both covered.)
