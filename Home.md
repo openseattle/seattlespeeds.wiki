@@ -4,7 +4,7 @@ This is the start page of the wiki for the **SEANetMap** project, a collaboratio
 Individuals run network performance tests, the City of Seattle collects the crowd-sourced network test data, and provides reports on the quality of broadband service throughout the city, while protecting individuals privacy.
 
 ## Demo
-The latest release of the code is live at [http://seattlegig.net](http://seattlegig.net)
+The latest release of the code, as deployed by the City of Seattle, is live at [http://broadbandmap.seattle.gov/](http://broadbandmap.seattle.gov/)
 
 (Note that the domain name broadbandtogether.com has no official connotations associated with it. It is simply a domain at which to demo the code.)
 
