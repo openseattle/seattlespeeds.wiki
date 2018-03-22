@@ -1,4 +1,4 @@
-![Southpark Cable Co. President](http://www.cabletv.com/wp-content/uploads/23880/southpark2-e1381512103454.png)
+![Southpark Cable Co. President](https://i.ytimg.com/vi/izXnCkrfjO0/maxresdefault.jpg)
 
 This is the start page of the wiki for the **SEANetMap** project, a collaboration between [[M-Lab|MLab]] and [Open Seattle](http://openseattle.org/). SEANetMap is web-based technology for communal situational awareness of the local broadband environment.
 Individuals run network performance tests, the City of Seattle collects the crowd-sourced network test data, and provides reports on the quality of broadband service throughout the city, while protecting individuals privacy.
